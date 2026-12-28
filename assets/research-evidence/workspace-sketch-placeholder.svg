@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="760" viewBox="0 0 1400 760">
+<defs><pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#deded3" stroke-width="1"/></pattern></defs>
+<rect width="1400" height="760" rx="18" fill="#fdfcf3"/><rect x="25" y="25" width="1350" height="710" fill="url(#grid)" opacity=".55"/>
+<g fill="none" stroke="#36504c" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round"><path d="M100 112L1289 108L1294 642L97 646z"/><path d="M103 170L1290 169M326 170L324 643M955 169L953 643"/>
+<circle cx="124" cy="139" r="6"/><circle cx="145" cy="139" r="6"/><circle cx="167" cy="139" r="6"/>
+<path d="M122 235l177 1 1 65-178-1zM122 317l174 1 2 62-176 2zM122 401l176-1 1 65-177 2z"/>
+<path d="M355 218L925 216L927 273L354 275zM358 295L922 295M358 317L823 319M359 339L898 338M359 365L843 366M359 389L905 389M360 413L803 413M359 441L895 440M358 465L848 466M359 488L921 487"/>
+<path d="M977 238L1266 237L1266 347L977 349zM991 278L1250 278M991 299L1219 299M977 368L1266 367L1266 493L976 490zM993 408L1250 408M993 430L1220 430M992 451L1234 452M1027 529L1255 530L1254 587L1024 585z"/>
+<path d="M628 530C651 568 856 568 965 421l-25 7m25-7-8 26" stroke="#685c91"/><path d="M435 365L912 365L909 417L434 418z" stroke="#967746" stroke-width="5"/>
+<path d="M114 203l165 1m87-1 132 1m486-1 162 1"/>
+</g>
+<g fill="#36504c" font-family="Bradley Hand,Chalkboard,Comic Sans MS,cursive" font-size="25"><text x="85" y="66" font-size="34">Workspace concept — how might we keep findings tied to their sources?</text><text x="201" y="146" font-size="24">Project / Hotel Booking</text><text x="125" y="226">Source library</text><text x="143" y="272">Video</text><text x="143" y="354">PDF notes</text><text x="143" y="437">Documents</text><text x="360" y="226">Evidence / original context</text><text x="440" y="506" font-size="21">selected observation</text><text x="978" y="226">Review panel</text><text x="990" y="262">Source linked</text><text x="990" y="396">Check category</text><text x="1045" y="564">Confirm / hold</text><text x="380" y="605" fill="#685c91">Keep context visible while reviewing</text><text x="103" y="703" font-size="23">Source → observation → review → finding</text></g></svg>

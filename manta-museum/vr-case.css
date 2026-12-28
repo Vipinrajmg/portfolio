@@ -1,0 +1,19 @@
+/* Private VR case pages. No changes to shared site design. */
+.vr-case .vr-hero{display:grid;grid-template-columns:minmax(0,.84fr) minmax(0,1.3fr);gap:clamp(1rem,3vw,3rem);align-items:center;padding-top:clamp(2rem,4vw,4rem);padding-bottom:2rem}
+.vr-case .vr-hero h1{font-size:clamp(2.4rem,5.3vw,5.1rem);letter-spacing:-.05em;line-height:1.04;margin-bottom:.6rem;overflow-wrap:anywhere}
+.vr-case .vr-lead{font-size:clamp(1.12rem,2vw,1.65rem);font-weight:550;line-height:1.4;margin-bottom:.85rem}
+.vr-case .vr-status{display:inline-block;font-size:.73rem;font-weight:650;letter-spacing:.08em;background:#d7e6d5;border:1px solid #aebfae;border-radius:20px;padding:.45rem .7rem}
+.vr-case .vr-hero-image{margin:0;min-width:0;background:#182221;border-radius:1rem;overflow:hidden;border:1px solid #9cac9d;box-shadow:0 12px 30px rgba(40,56,41,.16)}
+.vr-case .vr-hero-image img{display:block;width:100%;height:auto;max-height:520px;object-fit:contain}
+.vr-case .vr-hero-image figcaption{color:#e1eadc;background:#182221;font-size:.82rem;padding:.7rem 1rem;margin:0}
+.vr-case .vr-roles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.75rem;padding:1rem 0 1.5rem;margin:0}
+.vr-case .vr-roles div{background:#e5eee0;border:1px solid #bfcebb;border-radius:.65rem;padding:1rem;min-width:0}
+.vr-case .vr-roles dt{font-size:.77rem;font-weight:680;letter-spacing:.05em;text-transform:uppercase;margin-bottom:.4rem;color:#486355}.vr-case .vr-roles dd{font-size:.92rem;line-height:1.45;margin:0;overflow-wrap:anywhere}
+.vr-case .vr-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
+.vr-case .vr-gallery figure{margin:0;min-width:0;overflow:hidden;border:1px solid #b1c2af;border-radius:.8rem;background:#edf3e9}
+.vr-case .vr-gallery a{display:block;background:#182221}.vr-case .vr-gallery img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:contain}
+.vr-case .vr-gallery figcaption{display:grid;gap:.24rem;padding:.78rem 1rem;line-height:1.48;font-size:.86rem}.vr-case .vr-gallery figcaption span{color:#44604f}
+.vr-case .vr-note{margin:2rem 0;background:#e2ebdb;border:1px solid #aec1b0;border-radius:.8rem;padding:1.1rem;line-height:1.6;font-size:.88rem}
+.vr-case .vr-blocks article{min-width:0}.vr-case .vr-chapter{min-width:0;scroll-margin-top:100px}
+@media(max-width:900px){.vr-case .vr-hero{grid-template-columns:1fr}.vr-case .vr-roles{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:580px){.vr-case .vr-gallery,.vr-case .vr-roles{grid-template-columns:1fr}.vr-case .vr-hero h1{font-size:clamp(2rem,9vw,3.4rem)}.vr-case .vr-gallery figcaption{padding:.7rem .75rem}.vr-case .vr-hero{padding-top:1.2rem}}

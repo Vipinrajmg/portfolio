@@ -1,4 +1,217 @@
 <!doctype html>
-<html lang="en-IE"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><meta name="description" content="Private project case study by Vipin Raj MG. Available on request."><meta name="theme-color" content="#e4ecdf"><title>CineDove | Private case study | Vipin Raj MG</title><link rel="stylesheet" href="../styles.css"></head><body>
-<a class="skip" href="#main">Skip to content</a><header class="shell topbar"><a class="brand" href="../">Vipin Raj MG</a><nav aria-label="Main navigation"><a href="../#work">Work</a><a href="../#about">About</a></nav></header>
-<main id="main" class="shell section" style="min-height:70vh;display:grid;align-content:center;max-width:760px;text-align:center;padding-block:4rem"><img src="../assets/private-project.svg" alt="" width="360" height="225" style="margin-inline:auto;max-width:100%;height:auto;border-radius:20px"><p class="eyebrow" style="margin-top:2rem">Private case study</p><h1 style="font-size:clamp(2rem,7vw,4.5rem);overflow-wrap:anywhere;line-height:1.04">CineDove</h1><p style="max-width:55ch;margin:1rem auto 1.8rem;line-height:1.6">Project details and a live walkthrough are available on request. Please contact me for private access.</p><div style="display:flex;justify-content:center;gap:12px;flex-wrap:wrap"><a class="pill" href="mailto:mgvipinraj@gmail.com?subject=Private%20case%20study%20request">Request private access</a><a class="pill" href="../#work">Back to portfolio</a></div></main></body></html>
+<html lang="en-IE">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#e8efe3">
+  <meta name="description" content="CineDove is a native iOS filmmaking workspace in development. Explore the Studio and Crew prototypes, with verified screenplay, storyboard and character-sheet exports.">
+  <title>CineDove | Vipin Raj MG</title>
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="../hotel-booking/case-study.css">
+  <script src="../app.js" defer></script>
+  
+  <link rel="stylesheet" href="story.css?v=modern-frame-20261227">
+  <script src="prototype.js?v=screen-hotspots-20261227" defer></script>
+<link rel="stylesheet" href="../ia-diagrams.css">
+<meta name="referrer" content="no-referrer"><link rel="stylesheet" href="../case-evidence-notes.css"></head>
+<body id="top" class="cinedove-case">
+<a class="skip" href="#main">Skip to content</a>
+<header class="shell topbar case-topbar">
+  <a class="brand" href="../">Vipin Raj MG</a>
+  <a class="case-back" href="../">Back to portfolio</a>
+</header>
+<main class="shell" id="main">
+  <section class="cine-hero" aria-labelledby="case-title">
+    <div class="cine-hero-copy">
+      <p class="cine-kicker"><span></span> Independent product · Native iOS prototype</p>
+      <h1 id="case-title">Cine<span>Dove</span></h1>
+      <p class="cine-hero-line">From story<br>to the first shot.</p>
+      <p class="cine-lede">A filmmaking workspace that brings story development, scenes, shot planning and production documents into one connected project. Built-in Apple Intelligence can assist story development on supported devices.</p>
+      <div class="cine-hero-actions">
+        <a class="cine-button" href="#workflow">See how it works <span aria-hidden="true">↓</span></a>
+        <a class="cine-text-link" href="#outputs">Explore sample outputs</a><a class="cine-text-link" href="#crew">Meet CineDove Crew</a>
+      </div>
+      <p class="cine-status"><span aria-hidden="true"></span> Working prototype · In development</p>
+    </div>
+    <div class="cine-hero-art">
+      <figure class="cine-hero-paper">
+        <a href="media/last-repair-cover.png" target="_blank" rel="noopener"><img src="media/last-repair-cover.png" alt="Actual CineDove production-book cover for the fictional film The Last Repair with its title and character image" width="1000" height="1294"></a>
+        <figcaption>Actual production-book cover</figcaption>
+      </figure>
+      <figure class="cine-hero-device">
+        <a href="media/physical-iphone15-home-last-repair.png" target="_blank" rel="noopener"><img src="media/physical-iphone15-home-last-repair.png" alt="Actual CineDove Home on iPhone 15 Pro Max, showing The Last Repair manual production project with six scenes and fifteen shots" width="1290" height="2796"></a>
+        <figcaption>Actual iPhone 15 Pro Max capture · modern device presentation</figcaption>
+      </figure>
+    </div>
+  </section>
+  <dl class="cine-meta">
+    <div><dt>My role</dt><dd>Product design &amp; native prototyping</dd></div>
+    <div><dt>Audience</dt><dd>Independent filmmakers, students &amp; small production teams</dd></div>
+    <div><dt>Platform</dt><dd>iOS · Studio and Crew</dd></div>
+    <div><dt>Status</dt><dd>Native prototype tested · In development</dd></div>
+  </dl>
+  <aside class="studio-note case-tools" style="margin:0 0 1.15rem;padding:.85rem 1rem;border:1px solid #b8cbb9;border-radius:.65rem;background:#edf3e9;line-height:1.55;font-size:.95rem" aria-label="Design tools and technology"><strong>Tools &amp; technology.</strong> Xcode · SwiftUI/Swift · Apple Foundation Models for optional on-device story assistance · PDFKit and native PDF generation. The app is designed and iteratively implemented with AI-assisted coding; supported Apple Intelligence hardware is required for AI features.</aside>
+<nav class="studio-contents cine-nav" data-sticky-nav aria-label="Case study chapters">
+    <a href="#challenge">The challenge</a><a href="#prototype">Explore prototype</a><a href="#workflow">Native workflow</a><a href="#outputs">Production outputs</a><a href="#crew">CineDove Crew</a><a href="#information-architecture">Information architecture</a><a href="#validation">What I tested</a>
+  </nav>
+
+  <section class="cine-section" id="challenge" aria-labelledby="challenge-title">
+    <div class="cine-section-head">
+      <p class="eyebrow">01 · Design intent</p>
+      <h2 id="challenge-title">A film begins<br>before the camera rolls.</h2>
+      <p>Early production can involve a script document, character notes, a separate shot list and exports for different collaborators. My design goal is to keep these connected without making the filmmaker learn a complex production system.</p>
+    </div>
+    <div class="cine-principles">
+      <article><span class="cine-number">01</span><h3>Start in your own words</h3><p>Begin with a manual script or story draft. Built-in Apple Intelligence can help develop ideas on compatible devices; no separate third-party model download is required for this route.</p></article>
+      <article><span class="cine-number">02</span><h3>Keep the story and shots connected</h3><p>Organise the screenplay into editable scenes and plan shots against the same project.</p></article>
+      <article><span class="cine-number">03</span><h3>Make the handoff clear</h3><p>Review and export the documents each collaborator needs, including visual and written references.</p></article>
+    </div>
+    <aside class="cine-lineage" aria-labelledby="cine-lineage-title">
+      <div>
+        <p class="eyebrow">From earlier exploration to a working prototype</p>
+        <h3 id="cine-lineage-title">The idea began with Story Locator.</h3>
+        <p>My 2022 Story Locator concept explored map-based location scouting, visual references and storyboard planning. CineDove builds on that filmmaking interest, with a redesigned workflow that starts with the story and connects screenplay, scenes, shots and production documents. It is a new native prototype, not a claim that the earlier scouting features have all been implemented.</p>
+        <a class="cine-text-link" href="../story-locator/">Explore the original Story Locator case study <span aria-hidden="true">→</span></a>
+      </div>
+      <a class="cine-lineage-art" href="../story-locator/"><img src="../assets/story-locator.webp" alt="Story Locator, the earlier filmmaking design exploration" loading="lazy"></a>
+    </aside>
+  </section>
+
+  <section class="cine-section cine-prototype" id="prototype" aria-labelledby="prototype-title">
+    <div class="cine-section-head">
+      <p class="eyebrow">Interactive native-screen prototype</p>
+      <h2 id="prototype-title">A closer look at CineDove.</h2>
+      <p>Explore The Last Repair on a physical iPhone, a separate native simulator test of project setup and exports, or the Crew companion. Tap supported controls directly on the captured screens, or use the workflow and screen navigation. Original images and their capture sources are preserved.</p>
+    </div>
+    <div class="cine-prototype-panel" id="cine-screen-walkthrough">
+      <div class="cine-prototype-chooser">
+        <p class="cine-prototype-label" id="cine-prototype-flow-label">Choose a workflow</p>
+        <div class="cine-prototype-flow-select" role="group" aria-labelledby="cine-prototype-flow-label">
+          <button type="button" data-cine-flow="studio" aria-pressed="true">The Last Repair</button>
+          <button type="button" data-cine-flow="setup" aria-pressed="false">New film setup</button>
+          <button type="button" data-cine-flow="outputs" aria-pressed="false">Production outputs</button>
+          <button type="button" data-cine-flow="crew" aria-pressed="false">Crew companion</button>
+        </div>
+      </div>
+      <div class="cine-prototype-device-stage">
+        <figure class="cine-phone cine-prototype-device">
+          <a class="cine-device-shell" id="cine-prototype-original" href="media/physical-iphone15-home-last-repair.png" target="_blank" rel="noopener" aria-label="View original Home screenshot"><img id="cine-prototype-screen" src="media/physical-iphone15-home-last-repair.png" alt="Actual CineDove Studio Home on iPhone 15 Pro Max with The Last Repair project" width="1290" height="2796" decoding="async"></a>
+          <div id="cine-screen-hotspots" class="cine-screen-hotspots" role="group" aria-label="Interactive captured controls"></div>
+          <figcaption id="cine-prototype-source">Actual iPhone 15 Pro Max capture · Open the original image by selecting the phone.</figcaption>
+        </figure>
+      </div>
+      <div class="cine-prototype-controls">
+        <p class="cine-prototype-label" id="cine-prototype-step-label">Screen navigation</p>
+        <div class="cine-prototype-step-select" id="cine-prototype-steps" role="group" aria-labelledby="cine-prototype-step-label"></div>
+        <div class="cine-prototype-current" aria-live="polite" aria-atomic="true">
+          <span id="cine-prototype-counter" class="cine-number">01 / 05</span>
+          <h3 id="cine-prototype-current-title">Home</h3>
+          <p id="cine-prototype-current-description">Start a film project or return to The Last Repair, the six-scene, fifteen-shot fictional test film.</p>
+        </div>
+        <div class="cine-prototype-actions" role="group" aria-label="Walkthrough controls">
+          <button type="button" id="cine-prototype-back" disabled><span aria-hidden="true">←</span> Back</button>
+          <button type="button" id="cine-prototype-next" class="cine-prototype-next">Next <span aria-hidden="true">→</span></button>
+          <button type="button" id="cine-prototype-reset" class="cine-prototype-reset">Reset</button>
+        </div>
+        <p class="cine-prototype-note">Interactive screenshot walkthrough of the working native prototype, not a live browser app. Tap the supported controls or use the screen navigation. Reset returns to the first screen of the selected tour. AI generation, project edits and live Crew messaging require the native app.</p>
+      </div>
+      <noscript><p class="cine-evidence-note">The screenshot navigation requires JavaScript. The original captured screens are still available in the workflow, outputs and Crew sections below.</p></noscript>
+    </div>
+  </section>
+
+  <section class="cine-section" id="workflow" aria-labelledby="workflow-title">
+    <div class="cine-section-head">
+      <p class="eyebrow">02 · Actual interface</p>
+      <h2 id="workflow-title">Set up a short film.<br>From script to scenes.</h2>
+      <p>These are real screenshots from a native iPhone simulator test with a fictional, two-scene screenplay. The manual path does not require Apple Intelligence.</p>
+    </div>
+    <ol class="cine-flow">
+      <li><div class="cine-step-text"><span class="cine-number">01 / SET UP</span><h3>Define the project</h3><p>Choose the format and aspect ratio. Keep production method and genres optional until the filmmaker knows what they need.</p></div><figure class="cine-phone"><a class="cine-device-shell" href="media/native-project-details.png" target="_blank" rel="noopener"><img src="media/native-project-details.png" alt="Native Project Details screen with Short Film and 16:9 selected" width="828" height="1792" loading="lazy"></a><figcaption>Project setup · simulator</figcaption></figure></li>
+      <li><div class="cine-step-text"><span class="cine-number">02 / WRITE</span><h3>Enter the script</h3><p>Write or import a script directly. The interface makes clear that imported text is not automatically sent to AI.</p></div><figure class="cine-phone"><a class="cine-device-shell" href="media/native-script.png" target="_blank" rel="noopener"><img src="media/native-script.png" alt="Native Story and Script entry showing two fictional library scenes and file import" width="828" height="1792" loading="lazy"></a><figcaption>Manual screenplay · simulator</figcaption></figure></li>
+      <li><div class="cine-step-text"><span class="cine-number">03 / ORGANISE</span><h3>Review the breakdown</h3><p>The saved screenplay becomes two editable scenes. Missing shots are clearly flagged rather than presented as completed.</p></div><figure class="cine-phone"><a class="cine-device-shell" href="media/native-breakdown.png" target="_blank" rel="noopener"><img src="media/native-breakdown.png" alt="Native scene breakdown showing two scenes and zero shots, with warning and editable scene controls" width="828" height="1792" loading="lazy"></a><figcaption>Scene and shot plan · simulator</figcaption></figure></li>
+    </ol>
+    <p class="cine-evidence-note">Captures from a fictional QA project on 27 December 2026. The device frames are for presentation; open any screenshot to inspect its original, unaltered image at full resolution.</p>
+  </section>
+
+  <section class="cine-outputs" id="outputs" aria-labelledby="outputs-title">
+    <div class="cine-section-head">
+      <p class="cine-kicker"><span></span> 03 · From planning to production</p>
+      <h2 id="outputs-title">One project.<br>Documents for the next step.</h2>
+      <p>Document selection and preview let filmmakers review individual outputs before sharing them. The sample below uses a separate fictional test film, <em>The Last Repair</em>.</p>
+    </div>
+    <div class="cine-output-layout">
+      <div class="cine-output-description">
+        <h3>Review before exporting</h3>
+        <p>Choose the documents needed, preview the PDFs, then save them separately or as a ZIP. A clear “Not saved” state prevents incomplete documents being mistaken for finished work.</p>
+        <dl class="cine-stats"><div><dt>6</dt><dd>scenes</dd></div><div><dt>15</dt><dd>planned shots</dd></div><div><dt>5<span>m</span></dt><dd>test film runtime</dd></div></dl>
+        <p class="cine-label">Fictional export QA fixture, not a released film.</p>
+      </div>
+      <div class="cine-export-screens">
+        <figure class="cine-phone"><a class="cine-device-shell" href="media/native-export-selection.png" target="_blank" rel="noopener"><img src="media/native-export-selection.png" alt="Native Export Documents screen with toggles, not-saved statuses and Preview documents button" width="1206" height="2622" loading="lazy"></a><figcaption>Choose documents</figcaption></figure>
+        <figure class="cine-phone"><a class="cine-device-shell" href="media/native-pdf-preview.png" target="_blank" rel="noopener"><img src="media/native-pdf-preview.png" alt="Native PDF documents review screen listing separate synopsis, screenplay and storyboard PDFs and ZIP save option" width="1206" height="2622" loading="lazy"></a><figcaption>Preview separately</figcaption></figure>
+      </div>
+    </div>
+    <div class="cine-document-grid">
+      <figure><a href="media/last-repair-cover.png" target="_blank" rel="noopener"><img src="media/last-repair-cover.png" alt="Original cinematic production-book cover page with title and fictional scene illustration" width="1000" height="1294" loading="lazy"></a><figcaption><strong>Cover page</strong><span>Title, film artwork and tagline from the actual cinematic production-book export.</span></figcaption></figure>
+      <figure><a href="media/last-repair-storyboard.png" target="_blank" rel="noopener"><img src="media/last-repair-storyboard.png" alt="Original storyboard PDF page 3 for Scene 02 showing three illustrated shots, timecodes, actions, dialogue and sound notes" width="1000" height="1375" loading="lazy"></a><figcaption><strong>Visual storyboard</strong><span>Selected page from Scene 02, with all three saved shot references, timing, dialogue and sound notes.</span></figcaption></figure>
+      <figure><a href="media/last-repair-screenplay.png" target="_blank" rel="noopener"><img src="media/last-repair-screenplay.png" alt="Rendered screenplay PDF with scene headings, action and character dialogue" width="1000" height="1294" loading="lazy"></a><figcaption><strong>Screenplay</strong><span>Written scenes and dialogue in a separate printable document.</span></figcaption></figure>
+      <figure><a href="media/last-repair-character.png" target="_blank" rel="noopener"><img src="media/last-repair-character.png" alt="Rendered character sheet with fictional character reference image, appearance and scene appearances" width="999" height="1414" loading="lazy"></a><figcaption><strong>Character reference</strong><span>Editable character details, wardrobe guidance and appearances across the story.</span></figcaption></figure>
+    </div>
+    <p class="cine-evidence-note">Actual PDF page renders from the native export QA. Select a page to see the original full-resolution render. The storyboard preview is one fully illustrated page, not the complete film; the wider reference set was still being developed.</p>
+  </section>
+
+  <section class="cine-section cine-crew" id="crew" aria-labelledby="crew-title">
+    <div class="cine-section-head">
+      <p class="eyebrow">04 · Companion app</p>
+      <h2 id="crew-title">CineDove Crew.<br>Work in context.</h2>
+      <p>Studio is the filmmaking workspace. Crew is its separate companion app, designed to give collaborators a role-scoped view of shared work, production references and conversations without exposing the entire project.</p>
+    </div>
+    <div class="cine-crew-journey" aria-label="Intended Studio to Crew workflow"><span>Studio invites</span><span aria-hidden="true">→</span><span>Review &amp; join</span><span aria-hidden="true">→</span><span>Work, references &amp; messages</span></div>
+    <ol class="cine-flow">
+      <li><div class="cine-step-text"><span class="cine-number">01 / ACCESS</span><h3>Join a production</h3><p>Review an invitation, understand the privacy terms and use QR or a link to request access. Nearby sharing uses an encrypted paired connection between devices, not a cloud account or an always-on mesh.</p></div><figure class="cine-phone"><a class="cine-device-shell" href="media/crew-access.png" target="_blank" rel="noopener" aria-label="View actual Crew production access test screen"><img src="media/crew-access.png" alt="CineDove Crew native Production access screen for a fictional test, showing offline connection, QR and invitation link options and shared references" width="828" height="1792" loading="lazy" decoding="async"></a><figcaption>Production access · offline fixture</figcaption></figure></li>
+      <li><div class="cine-step-text"><span class="cine-number">02 / WORK</span><h3>Focus on shared work</h3><p>Role-specific work briefs, saved references and checklist status help a collaborator understand what needs attention. The interface distinguishes an open item from verified work.</p></div><figure class="cine-phone"><a class="cine-device-shell" href="media/crew-work.png" target="_blank" rel="noopener" aria-label="View actual Crew My Work test screen"><img src="media/crew-work.png" alt="CineDove Crew native My Work interface with a fictional Art checklist, open item count, verified state and two shared references; saved work offline" width="828" height="1792" loading="lazy" decoding="async"></a><figcaption>My Work · fictional checklist fixture</figcaption></figure></li>
+      <li><div class="cine-step-text"><span class="cine-number">03 / COMMUNICATE</span><h3>Keep instructions visible</h3><p>Production conversations show delivery state and replies. The prototype keeps saved content available offline, while making clear that sending requires a valid connection and access; receiving a message is not proof of completed work.</p></div><figure class="cine-phone"><a class="cine-device-shell" href="media/crew-art-chat.png" target="_blank" rel="noopener" aria-label="View actual Crew communication test screen"><img src="media/crew-art-chat.png" alt="CineDove Crew native Art conversation with fictional test messages, delivery status, offline sending lock and unavailable live audio and video calls" width="828" height="1792" loading="lazy" decoding="async"></a><figcaption>Art conversation · fictional message fixture</figcaption></figure></li>
+    </ol>
+    <p class="cine-evidence-note">Actual native simulator captures from the fictional QA Lantern fixture, 27 December 2026, presented in device frames. These demonstrate interface states, not a completed real production or live assignment synchronisation. No real invitations, personal contact data or credentials are displayed.</p>
+    <aside class="cine-crew-limits"><h3>Prototype boundary</h3><p>Nearby joining and two-way text communication have been exercised in local prototype testing. Production-wide assignment synchronisation, remote internet messaging, push notifications and live audio or video conferencing are not established in this version. Crew and Studio remain in development.</p></aside>
+  </section>
+
+  <section class="section studio-chapter" id="information-architecture" aria-labelledby="ia-title"><div class="studio-heading"><p class="eyebrow">Product structure</p><h2 id="ia-title">The production workspace and crew companion</h2><p>How project-level work and the companion app organise information.</p></div><figure class="ia-flow" aria-labelledby="cine-ia-caption"><figcaption id="cine-ia-caption">Connected information architecture · Studio and separate Crew companion</figcaption><ul class="ia-tree"><li><div class="ia-node ia-root"><span class="ia-kind">Two native apps</span><strong>CineDove product family</strong></div><ul class="ia-spread" style="--ia-columns:2"><li><div class="ia-node ia-primary"><span class="ia-kind">Workspace</span><strong>CineDove Studio</strong></div><ul><li><div class="ia-node ia-primary"><span class="ia-kind">Workspace</span><strong>Home</strong></div><ul><li><div class="ia-node ia-primary"><span class="ia-kind">Workspace</span><strong>Project details</strong></div><ul><li><div class="ia-node ia-leaf"><strong>Script</strong></div></li><li><div class="ia-node ia-leaf"><strong>Breakdown</strong></div></li><li><div class="ia-node ia-leaf"><strong>Output selection / PDF preview</strong></div></li></ul></li></ul></li><li><div class="ia-node ia-leaf"><strong>Story Planner</strong></div></li><li><div class="ia-node ia-leaf"><strong>Scenes</strong></div></li><li><div class="ia-node ia-leaf"><strong>Crew</strong></div></li><li><div class="ia-node ia-leaf"><strong>Settings</strong></div></li></ul></li><li><div class="ia-node ia-primary"><span class="ia-kind">Separate companion app</span><strong>CineDove Crew</strong></div><ul><li><div class="ia-node ia-leaf"><strong>My Work</strong></div></li><li><div class="ia-node ia-leaf"><strong>Messages</strong></div></li><li><div class="ia-node ia-leaf"><strong>Team</strong></div></li><li><div class="ia-node ia-leaf"><strong>Updates</strong></div></li></ul></li></ul></li></ul><p class="ia-caption">The two applications remain separate. Studio’s project workflow is distinct from Crew’s task and communication tabs; the map documents source navigation and selected workflow evidence, not a complete remote collaboration service.</p></figure></section>
+<section class="cine-section" id="validation" aria-labelledby="validation-title">
+    <div class="cine-section-head">
+      <p class="eyebrow">05 · Build and test</p>
+      <h2 id="validation-title">Learn through a working prototype.</h2>
+      <p>The prototype allowed me to test the design on native screens instead of relying on static mockups alone.</p>
+    </div>
+    <div class="cine-validation">
+      <article><p class="cine-tag">Verified in this prototype</p><h3>Manual filmmaking workflow</h3><p>The native simulator test completed project setup, entered a two-scene screenplay, saved the project, opened its detail screen, and checked the scene breakdown. Separate document exports were independently tested with the fictional film fixture.</p></article>
+      <article><p class="cine-tag">In development</p><h3>Assisted and collaborative creation</h3><p>Built-in Apple Intelligence can assist story development on compatible devices, without a separate third-party model download. Advanced image continuity, AR camera workflows and broader crew collaboration beyond the tested nearby exchange still need further validation. This is not a released App Store product or a live Figma demo.</p></article>
+    </div>
+    <p class="cine-invite">Interested in the native design? <a href="../">Request a walkthrough.</a></p>
+  </section>
+</main>
+<section class="shell section related-work" aria-label="Related case navigation"><div class="related-heading"><div><p class="eyebrow">Other case studies</p><h2>Explore the work</h2></div><a class="inline-link" href="../">Portfolio ↗</a></div><div class="studio-columns"><article><h3><a href="../ux-research-studio/">UX Research Studio</a></h3><p>Independent case study</p></article><article><h3><a href="../lumapilot/">LumaPilot</a></h3><p>Independent case study</p></article><article><h3><a href="../studioprompter/">StudioPrompter</a></h3><p>Independent case study</p></article></div><p><a class="inline-link" href="../">Return to portfolio ↗</a></p></section>
+<footer class="site-footer" id="contact">
+  <div class="shell site-footer-inner">
+    <div class="footer-main">
+      <div class="footer-signoff">
+        <p class="eyebrow">Have a project in mind?</p>
+        <h2>Let’s make it<br><em>thoughtful.</em></h2>
+        <a class="footer-email" href="mailto:mgvipinraj@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg><span>Get in touch</span></a>
+      </div>
+      <div class="footer-details">
+        <p class="footer-name">Vipin Raj MG</p><p class="footer-role">Product designer · Dublin, Ireland</p>
+        <nav class="footer-nav" aria-label="Footer navigation"><a href="../">Selected work</a><a href="../">Experience</a><a href="../">About</a><a href="#top">Back to top</a></nav>
+        <nav class="footer-socials" aria-label="Social profiles">
+          <a href="https://www.linkedin.com/in/vipinrajmg/" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9v10M5 5v.1M10 19v-6a4 4 0 0 1 8 0v6M10 10v9"/></svg><span>LinkedIn</span></a>
+          <a href="https://www.behance.net/mgvipinraj" aria-label="Behance"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h8a3 3 0 0 1 0 6H3zm0 6h9a3.5 3.5 0 0 1 0 7H3zm13-5h5m-6 7h7a3.5 3.5 0 0 0-7 0Zm0 0a3.5 3.5 0 0 0 6 2"/></svg><span>Behance</span></a>
+          <a href="https://www.instagram.com/mgvipinraj/" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg><span>Instagram</span></a>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-bottom"><span>© <span class="current-year">2026</span> Vipin Raj MG</span><span>Designed with care in Dublin</span></div>
+  </div>
+</footer>
+
+</body>
+</html>
