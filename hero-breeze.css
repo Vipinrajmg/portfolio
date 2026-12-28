@@ -1,0 +1,33 @@
+/* Native, animated watercolor-inspired homepage hero. Other sections remain unchanged. */
+.hero-breeze-stage{position:relative;isolation:isolate;overflow:clip;background:linear-gradient(180deg,var(--paper),#edf1e1 35%,#e9efdf 76%,var(--paper));--wash-x:0px;--wash-y:0px}
+.hero-breeze{position:relative;z-index:2;grid-template-columns:minmax(0,1.03fr) minmax(0,.97fr);min-height:clamp(36rem,49vw,47rem);padding-block:clamp(3rem,6.4vw,6.1rem) clamp(6.7rem,9vw,9rem);align-items:center;pointer-events:none}
+.hero-breeze .hero-breeze-copy{pointer-events:auto;min-width:0;max-width:40rem}
+.hero-breeze .intro{max-width:36rem}
+.hero-breeze-visuals{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.hero-breeze-paper{position:absolute;inset:0;opacity:.10;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180' viewBox='0 0 180 180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.64' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.7'/%3E%3C/svg%3E");mix-blend-mode:multiply}
+.hero-breeze-paint{position:absolute;inset:0;width:100%;height:100%;object-fit:fill;opacity:.96;transform:translate3d(var(--ribbon-x,0px),var(--ribbon-y,0px),0) scale(1.015);transform-origin:75% 65%;will-change:transform}
+.hero-breeze-wash{position:absolute;left:-1.5%;bottom:-1%;width:103%;height:31%;object-fit:fill;transform:translate3d(var(--wash-x),var(--wash-y),0) scale(1.025);will-change:transform;opacity:.85}
+.hero-breeze-canvas{position:absolute;inset:0;width:100%;height:100%;display:block;pointer-events:none}
+.hero-breeze-feather{position:absolute;inset:auto 0 0;height:16%;background:linear-gradient(180deg,transparent,var(--paper));pointer-events:none}
+.hero-breeze-stage + #work{border-top-color:transparent;padding-top:clamp(1.25rem,3vw,2.7rem)}
+@media(min-width:761px) and (max-width:1120px){.home-topbar{flex-wrap:wrap;min-height:0;padding-block:.7rem;gap:.45rem}.home-topbar nav{order:3;flex-basis:100%;flex-wrap:wrap;gap:.05rem .85rem;padding:.1rem 0 .25rem}}
+@media(max-width:1000px){.hero-breeze{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);min-height:34rem}.hero-breeze .intro{max-width:34rem}}
+@media(max-width:760px){.hero-breeze{grid-template-columns:minmax(0,1fr);padding-block:2.65rem clamp(12rem,49vw,16rem);min-height:0;gap:0}.hero-breeze .hero-breeze-copy{max-width:100%}.hero-breeze .intro{max-width:100%}.hero-breeze-visuals{inset:auto 0 0;height:clamp(210px,58vw,340px)}.hero-breeze-paint{object-fit:cover;object-position:88% 100%}.hero-breeze-wash{height:45%;bottom:-1%;object-fit:cover;object-position:82% 100%}.hero-breeze-feather{height:23%}.hero-breeze-stage + #work{padding-top:1.75rem}}
+@media(max-width:360px){.hero-breeze .intro{gap:.65rem}.hero-breeze .portrait-frame{width:64px}.hero-breeze .intro p{font-size:.98rem}.hero-breeze h1{font-size:clamp(2.8rem,10vw,3.15rem)}}
+@media(prefers-reduced-motion:reduce){.hero-breeze-paint,.hero-breeze-wash{transform:none!important;will-change:auto}.hero-breeze .olive-art img{animation:none!important}}
+
+/* Responsive art gently appears beneath the mobile copy; maintain readable wash. */
+@media(max-width:760px){.hero-breeze{padding-block:2.5rem 8rem}.hero-breeze-visuals{inset:0;height:100%}.hero-breeze-paint,.hero-breeze-canvas{top:26%;height:74%;opacity:.62;mask-image:linear-gradient(to bottom,transparent 0%,#000 29%,#000 86%,transparent 100%);-webkit-mask-image:linear-gradient(to bottom,transparent 0%,#000 29%,#000 86%,transparent 100%)}.hero-breeze .hero-breeze-copy{position:relative}.hero-breeze .hero-breeze-copy::before{content:"";position:absolute;inset:-1rem -1.2rem -1.8rem;z-index:-1;background:radial-gradient(ellipse at 38% 38%,#e8efe3eb 8%,#e8efe3c9 55%,#e8efe340 85%,transparent);pointer-events:none}.hero-breeze .intro{display:grid;grid-template-columns:1fr;gap:.8rem;align-items:start}.hero-breeze .portrait-frame{width:80px}.hero-breeze .intro>div{border:0;padding:0}.hero-breeze .intro p{font-size:clamp(1rem,3.8vw,1.15rem);line-height:1.55}.hero-breeze-wash{height:27%}}
+
+/* Exact art-only textured crop. The canvas deforms the same pigment texture;
+   static image is an accessible performance fallback before canvas is ready. */
+.hero-breeze-paint{left:auto;right:0;width:57%;object-fit:fill;mask-image:linear-gradient(to right,transparent 0%,#000 13%);-webkit-mask-image:linear-gradient(to right,transparent 0%,#000 13%)}
+.hero-breeze-stage[data-art-ready="true"] .hero-breeze-paint{opacity:0}
+.hero-breeze-wash{height:25%;bottom:-1%;opacity:.94;mask-image:linear-gradient(to bottom,transparent 0%,#000 25%,#000 68%,transparent 100%);-webkit-mask-image:linear-gradient(to bottom,transparent 0%,#000 25%,#000 68%,transparent 100%)}
+@media(max-width:760px){.hero-breeze-paint{width:100%;right:0;object-fit:cover;object-position:right bottom;opacity:.62;mask-image:linear-gradient(to bottom,transparent 0%,#000 29%,#000 86%,transparent 100%);-webkit-mask-image:linear-gradient(to bottom,transparent 0%,#000 29%,#000 86%,transparent 100%)}.hero-breeze-wash{height:22%;bottom:0;opacity:.77}.hero-breeze-copy::before{background:radial-gradient(ellipse at 38% 38%,#e8efe3f5 20%,#e8efe3dc 65%,#e8efe340 92%,transparent)!important}}
+
+@media(max-width:760px){.hero-breeze-copy::before{inset:-1rem -1.2rem -5rem!important;background:linear-gradient(180deg,#e8efe3f5 0%,#e8efe3df 57%,#e8efe3a0 73%,#e8efe300 100%)!important;mask-image:linear-gradient(to bottom,#000 0%,#000 76%,transparent 100%);-webkit-mask-image:linear-gradient(to bottom,#000 0%,#000 76%,transparent 100%)}}
+/* The genuine portrait stays its original natural colour, with a quiet double oval frame. */
+.hero-breeze .portrait img{filter:none!important}
+.hero-breeze .portrait{border:1.5px solid #82966f;box-shadow:0 0 0 3px #eef2e5,0 0 0 4px #aab991,0 7px 18px #3a52332b}
+@media(max-width:480px){.hero-breeze .portrait{box-shadow:0 0 0 2px #eef2e5,0 0 0 3px #aab991,0 5px 12px #3a523326}}

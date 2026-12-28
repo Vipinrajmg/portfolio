@@ -1,0 +1,49 @@
+/* Connected information architecture. Nested HTML lists encode the actual parent–child relationship; lines attach each card to its parent. */
+.ia-flow{--ia-ink:#193829;--ia-muted:#486355;--ia-edge:#b8cbb9;--ia-line:#789e89;--ia-gap:.65rem;--ia-column-gap:.7rem;--ia-branch-height:2.1rem;--ia-indent:1rem;position:relative;min-width:0;margin:clamp(1.2rem,2.4vw,2rem) 0;color:var(--ia-ink);padding:clamp(.85rem,2vw,1.35rem);border:1px solid #aebfae;border-radius:.85rem;background:linear-gradient(150deg,#edf4e9,#e4eee2);}
+.ia-flow>figcaption{font-family:var(--sans,system-ui);font-size:.87rem;font-weight:650;line-height:1.55;color:var(--ia-muted);margin:0 0 .85rem;}
+.ia-flow .ia-caption{font-size:.88rem;line-height:1.55;color:var(--ia-muted);padding-top:.85rem;max-width:90ch;}
+.ia-flow .ia-tree,.ia-flow .ia-tree ul{list-style:none;padding:0;margin:0;min-width:0;}
+.ia-flow .ia-tree li{position:relative;min-width:0;}
+.ia-flow .ia-node{display:block;position:relative;min-width:0;min-height:2.15rem;line-height:1.33;border:1px solid #adbfaf;border-radius:.5rem;padding:.54rem .63rem;background:#f8fbf6;color:var(--ia-ink);font-family:var(--sans,system-ui);font-size:.86rem;font-weight:680;overflow-wrap:anywhere;box-shadow:0 2px 6px #31533a08;}
+.ia-flow .ia-node strong{display:block;font:inherit;font-weight:740;}
+.ia-flow .ia-node .ia-kind{display:block;font-size:.62rem;font-weight:750;line-height:1.25;color:#486d59;text-transform:uppercase;letter-spacing:.065em;margin-bottom:.22rem;}
+.ia-flow .ia-node small{display:block;font-size:.79rem;line-height:1.46;color:var(--ia-muted);font-weight:500;margin-top:.25rem;overflow-wrap:anywhere;}
+.ia-flow .ia-node.ia-root{font-size:clamp(1rem,1.7vw,1.18rem);background:#235c45;color:#f5fbf4;border-color:#235c45;text-align:center;padding:.74rem .8rem;}
+.ia-flow .ia-node.ia-root .ia-kind,.ia-flow .ia-node.ia-root small{color:#d8eee0;}
+.ia-flow .ia-node.ia-primary{background:#d7e8d8;border-color:#93b49a;}
+.ia-flow .ia-node.ia-leaf{background:#f8fbf5;font-weight:620;}
+.ia-flow .ia-node.ia-conditional{border-style:dashed;background:#edf2ed;}
+.ia-flow .ia-node.ia-conditional .ia-kind{color:#6e6651;}
+.ia-flow .ia-tree li>ul{position:relative;margin-left:.65rem;padding-left:var(--ia-indent);}
+.ia-flow .ia-tree li>ul>li{position:relative;padding-top:var(--ia-gap);}
+.ia-flow .ia-tree li>ul>li::before{content:"";position:absolute;left:calc(-1 * var(--ia-indent));top:0;bottom:0;border-left:1.5px solid var(--ia-line);pointer-events:none;}
+.ia-flow .ia-tree li>ul>li::after{content:"";position:absolute;left:calc(-1 * var(--ia-indent));top:calc(var(--ia-gap) + 1.05rem);width:var(--ia-indent);border-top:1.5px solid var(--ia-line);pointer-events:none;}
+.ia-flow .ia-tree li>ul>li:last-child::before{bottom:auto;height:calc(var(--ia-gap) + 1.05rem);}
+.ia-flow .ia-tree li>ul.ia-spread{--ia-columns:4;}
+/* On a wide viewport every direct branch has a vertical connector, joined by
+   an exact continuous horizontal spine. First/last pieces end at their node
+   centres, not at arbitrary offsets. The parent joins the middle of the spine. */
+@media (min-width:1100px){
+ .ia-flow .ia-tree li>ul.ia-spread{margin:0;padding:var(--ia-branch-height) 0 0;display:grid;grid-template-columns:repeat(var(--ia-columns),minmax(0,1fr));gap:var(--ia-column-gap);align-items:start;}
+ .ia-flow .ia-tree li:has(>ul.ia-spread)>.ia-node.ia-root{width:min(100%,36rem);margin-inline:auto;}
+ .ia-flow .ia-tree li>ul.ia-spread::before{content:"";position:absolute;left:50%;top:0;height:calc(var(--ia-branch-height) / 2);border-left:1.5px solid var(--ia-line);pointer-events:none;}
+ .ia-flow .ia-tree li>ul.ia-spread>li{padding-top:0;}
+ .ia-flow .ia-tree li>ul.ia-spread>li::before,.ia-flow .ia-tree li>ul.ia-spread>li:last-child::before{content:"";position:absolute;top:calc(-1 * var(--ia-branch-height) / 2);bottom:auto;left:50%;height:calc(var(--ia-branch-height) / 2);width:0;border:0;border-left:1.5px solid var(--ia-line);pointer-events:none;}
+ .ia-flow .ia-tree li>ul.ia-spread>li::after{content:"";position:absolute;top:calc(-1 * var(--ia-branch-height) / 2);left:calc(-1 * var(--ia-column-gap) / 2);right:calc(-1 * var(--ia-column-gap) / 2);width:auto;border-top:1.5px solid var(--ia-line);pointer-events:none;}
+ .ia-flow .ia-tree li>ul.ia-spread>li:first-child::after{left:50%;}
+ .ia-flow .ia-tree li>ul.ia-spread>li:last-child::after{right:50%;}
+ .ia-flow .ia-tree li>ul.ia-spread>li:only-child::after{display:none;}
+ .ia-flow .ia-tree li>ul.ia-spread>li>.ia-node{text-align:center;min-height:3.3rem;display:flex;flex-direction:column;justify-content:center;}
+ .ia-flow .ia-tree li>ul.ia-spread>li>.ia-node small{text-align:center;}
+ .ia-flow.ia-dense .ia-tree li>ul:not(.ia-spread){--ia-indent:.7rem;margin-left:.42rem;}
+ .ia-flow.ia-dense .ia-node{padding:.49rem .46rem;font-size:.81rem;}
+ .ia-flow.ia-dense .ia-node small{font-size:.75rem;line-height:1.44;}
+}
+@media(max-width:680px){
+ .ia-flow{--ia-gap:.57rem;--ia-indent:.85rem;padding:.65rem;}
+ .ia-flow .ia-tree li>ul{margin-left:.5rem;}
+ .ia-flow .ia-node{padding:.47rem .5rem;font-size:.86rem;}
+ .ia-flow .ia-node .ia-kind{font-size:.64rem;}
+ .ia-flow .ia-node small{font-size:.8rem;}
+}
+@media(max-width:360px){.ia-flow{--ia-indent:.7rem;}.ia-flow .ia-tree li>ul{margin-left:.32rem;}.ia-flow .ia-node{padding:.43rem .42rem;}.ia-flow .ia-node small{font-size:.78rem;}}

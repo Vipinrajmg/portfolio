@@ -1,0 +1,137 @@
+/* Only the Voyastay case study; the shared case stylesheet and hero stay untouched. */
+.voyastay-meta{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.2rem 1.8rem;margin:0;padding:1.55rem 0 1.8rem;border-top:1px solid var(--line);}
+.voyastay-meta dt,.voyastay-step{font-size:.77rem;line-height:1.4;letter-spacing:.11em;text-transform:uppercase;font-weight:750;color:#42634e;}
+.voyastay-meta dd{font-size:1rem;line-height:1.52;font-weight:600;margin:.45rem 0 0;}
+.voyastay-evidence-grid,.voyastay-sketch-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(1rem,3vw,2rem);margin-block:1.35rem 0;}
+.voyastay-evidence-grid article{min-width:0;background:#f3f6ef;border:1px solid var(--line);border-radius:.7rem;padding:clamp(1rem,2.4vw,1.55rem);}
+.voyastay-evidence-grid h3{margin:.65rem 0 .65rem;}
+.voyastay-evidence-grid p{color:var(--muted);max-width:60ch;line-height:1.7;}
+.voyastay-evidence-grid .inline-link{font-size:.91rem;line-height:1.45;margin:.8rem .35rem 0 0;}
+.voyastay-document-feature{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,.8fr);align-items:center;gap:clamp(1rem,4vw,2.4rem);margin-top:clamp(1.75rem,4vw,2.9rem);}
+.voyastay-document-feature a,.voyastay-sketch-grid a{display:block;min-width:0;border:1px solid var(--line);border-radius:.55rem;overflow:hidden;background:#fff;}
+.voyastay-document-feature img,.voyastay-sketch-grid img{width:100%;height:auto;object-fit:contain;display:block;}
+.voyastay-document-feature figcaption,.voyastay-sketch-grid figcaption,.voyastay-screen-grid figcaption{font:500 .94rem/1.6 var(--sans);color:var(--muted);margin:.65rem 0 0;}
+.voyastay-document-feature figcaption strong,.voyastay-sketch-grid figcaption strong,.voyastay-screen-grid figcaption strong{display:block;font:650 1.1rem/1.4 var(--sans);color:var(--ink);margin-bottom:.35rem;}
+.voyastay-document-feature figcaption span,.voyastay-sketch-grid figcaption span,.voyastay-screen-grid figcaption span{display:block;max-width:58ch;}
+.voyastay-sketch-grid figure{min-width:0;}
+.voyastay-screen-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(.85rem,2.4vw,1.75rem);}
+.voyastay-screen-grid figure{min-width:0;display:grid;align-content:start;}
+.voyastay-screen-preview{width:100%;aspect-ratio:390/844;min-width:0;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#819781 #f0f5f2;background:#f5f8fa;border:1px solid #879da0;border-radius:1rem;box-shadow:0 6px 18px #213d3020;}
+.voyastay-screen-preview img{display:block;width:100%;height:auto;object-fit:contain;}
+.voyastay-screen-grid figcaption a{display:inline-block;font-size:.88rem;font-weight:650;margin-top:.55rem;}
+.voyastay-note{font-size:.92rem;color:var(--muted);line-height:1.6;max-width:70ch;margin:1.35rem 0 0;}
+.voyastay-prototype-actions{display:flex;align-items:center;flex-wrap:wrap;gap:.7rem 1.2rem;margin-top:1.4rem;}
+.voyastay-prototype-actions .inline-link{margin:0;}
+.voyastay-case .studio-contents a{min-height:44px;}
+.voyastay-case .case-documents{scroll-margin-top:1rem;}
+@media(max-width:850px){.voyastay-meta{grid-template-columns:repeat(2,minmax(0,1fr));}.voyastay-screen-grid{grid-template-columns:repeat(2,minmax(0,1fr));}.voyastay-document-feature{grid-template-columns:minmax(0,1fr);}.voyastay-document-feature img{max-height:520px;}}
+@media(max-width:640px){.voyastay-evidence-grid,.voyastay-sketch-grid{grid-template-columns:minmax(0,1fr);}.voyastay-sketch-grid figure{width:min(100%,390px);margin-inline:auto;}.voyastay-screen-grid{grid-template-columns:minmax(0,1fr);gap:1.8rem;}.voyastay-screen-grid figure{width:min(100%,300px);margin-inline:auto;}.voyastay-meta dd{font-size:.94rem;}}
+@media(max-width:360px){.voyastay-meta{grid-template-columns:1fr;gap:1rem;}}
+
+/* Visually verified captures of the original Hotel Booking design-process board. */
+.voyastay-board-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.55rem;margin-top:1.6rem}
+.voyastay-board-gallery figure{display:flex;flex-direction:column;min-width:0;margin:0;padding:1rem;border:1px solid #b8c5b7;border-radius:.9rem;background:#fff;box-shadow:0 6px 20px #253c301a}
+.voyastay-board-gallery .voyastay-board-wide{grid-column:1/-1}
+.voyastay-board-screenshot{display:flex;align-items:center;justify-content:center;min-width:0;height:clamp(12rem,27vw,24rem);background:#f1f3ef;border:1px solid #e3e8e1;border-radius:.5rem;overflow:hidden}
+.voyastay-board-screenshot img{width:100%;height:100%;min-width:0;object-fit:contain;display:block}
+.voyastay-board-gallery .voyastay-board-wide .voyastay-board-screenshot{height:auto;min-height:9rem}
+.voyastay-board-gallery .voyastay-board-wide .voyastay-board-screenshot img{height:auto}
+.voyastay-board-gallery figcaption{color:var(--muted);font:500 .94rem/1.6 var(--sans);margin:.8rem 0 0}
+.voyastay-board-gallery figcaption strong{display:block;color:var(--ink);font:650 1.12rem/1.35 var(--sans);margin-bottom:.35rem}
+.voyastay-board-gallery figcaption span{display:block}
+.voyastay-board-gallery figcaption .inline-link{display:inline-block;margin:.7rem 0 0;font-size:.88rem}
+.voyastay-board-secondary{margin-top:1.7rem;border-top:1px solid var(--line);padding-top:1rem}
+.voyastay-board-secondary summary{font-weight:650;cursor:pointer}
+@media(max-width:640px){.voyastay-board-gallery{grid-template-columns:minmax(0,1fr)}.voyastay-board-screenshot{height:clamp(12rem,70vw,20rem)}.voyastay-board-gallery .voyastay-board-wide{grid-column:auto}.voyastay-board-gallery .voyastay-board-wide .voyastay-board-screenshot{min-height:7rem}}
+
+/* Keep panoramic board captures legible, without empty letterboxing. */
+.voyastay-board-gallery figure:nth-child(-n+2){grid-column:1/-1}
+.voyastay-board-gallery figure:nth-child(-n+2) .voyastay-board-screenshot{height:auto;min-height:0}
+.voyastay-board-gallery figure:nth-child(-n+2) .voyastay-board-screenshot img{height:auto}
+@media(max-width:640px){.voyastay-board-gallery figure:nth-child(-n+2){grid-column:auto}.voyastay-board-gallery figure:nth-child(-n+2) .voyastay-board-screenshot{min-height:0}}
+
+/* Original live Figma prototype and evidence-based task guide. */
+.voyastay-prototype-split{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.3fr);gap:clamp(1.7rem,4vw,3.8rem);align-items:start}
+.voyastay-prototype-guide{min-width:0;padding:clamp(.65rem,1.5vw,1.2rem) 0}
+.voyastay-prototype-guide>p:not(.voyastay-step){font-size:clamp(1rem,.96rem + .24vw,1.09rem);line-height:1.7;color:var(--muted);max-width:58ch}
+.voyastay-prototype-guide h3{margin:.65rem 0 .85rem}
+.voyastay-prototype-steps{counter-reset:prototype-step;display:grid;gap:0;list-style:none;padding:0;margin:1.45rem 0 0}
+.voyastay-prototype-steps li{counter-increment:prototype-step;display:grid;grid-template-columns:2.05rem minmax(0,1fr);gap:.8rem;align-items:start;border-top:1px solid var(--line);padding:1.05rem 0}
+.voyastay-prototype-steps li::before{content:counter(prototype-step,decimal-leading-zero);color:#42634e;font-size:.81rem;font-weight:750;line-height:1.3;margin-top:.25rem}
+.voyastay-prototype-steps h4{font-family:var(--sans);font-size:1.09rem;line-height:1.4;margin:0 0 .25rem;font-weight:700;color:var(--ink)}
+.voyastay-prototype-steps p{font-size:.97rem;line-height:1.65;color:var(--muted)}
+.voyastay-prototype-guide-actions{display:flex;flex-wrap:wrap;gap:.45rem 1rem;margin-top:.9rem}
+.voyastay-prototype-guide-actions .inline-link{font-size:.91rem;margin:0;min-height:44px;display:inline-flex;align-items:center}
+.voyastay-live-prototype{min-width:0;width:100%;margin:0;border:1px solid #aebfb0;border-radius:.85rem;overflow:hidden;background:#f4f7f1;box-shadow:0 8px 26px #253c3015}
+.voyastay-embed-header{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;padding:.8rem 1rem;line-height:1.4;background:#e2ebdf;border-bottom:1px solid var(--line);font-size:.94rem;color:var(--ink)}
+.voyastay-embed-header>span:last-child{margin-left:auto;font-size:.8rem;font-weight:650;color:#42634e}
+.voyastay-embed-dot{width:.5rem;height:.5rem;border-radius:50%;background:#527f5f;flex:none}
+.voyastay-live-prototype iframe{display:block;width:100%;max-width:100%;height:clamp(44rem,78vh,52rem);border:0;background:#f0f3ee}
+.voyastay-live-prototype figcaption{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.55rem 1rem;padding:.65rem 1rem .85rem;margin:0;border-top:1px solid var(--line);font:500 .9rem/1.5 var(--sans);color:var(--muted)}
+.voyastay-live-prototype figcaption>span{max-width:49ch}
+.voyastay-live-prototype figcaption .inline-link{margin:0;min-height:44px;display:inline-flex;align-items:center}
+.voyastay-original-screens{margin-top:clamp(2rem,4vw,3rem);padding:1.15rem 0 0;border-top:1px solid var(--line)}
+.voyastay-original-screens summary{cursor:pointer;font-weight:700;line-height:1.5;font-size:1.03rem;width:fit-content;padding:.45rem .2rem;min-height:44px}
+.voyastay-original-screens .voyastay-screen-grid{margin-top:1.4rem}
+@media(max-width:850px){.voyastay-prototype-split{grid-template-columns:minmax(0,1fr);gap:1.5rem}.voyastay-live-prototype{grid-row:1}.voyastay-live-prototype iframe{height:clamp(34rem,85svh,48rem)}}
+@media(max-width:480px){.voyastay-embed-header{padding:.75rem .7rem;gap:.45rem;font-size:.86rem}.voyastay-live-prototype figcaption{padding:.65rem .7rem}.voyastay-prototype-steps li{grid-template-columns:1.8rem minmax(0,1fr);gap:.65rem}.voyastay-embed-header>span:last-child{font-size:.74rem}}
+.voyastay-embed-open{margin-left:auto;font-size:.81rem;font-weight:650;line-height:1.35;white-space:nowrap;display:inline-flex;align-items:center;min-height:44px;color:#294a36}
+.voyastay-live-prototype figcaption>span{max-width:65ch}
+@media(max-width:480px){.voyastay-embed-open{margin-left:0;font-size:.78rem}}
+
+/* Device-shaped presentation for the live embed. The iframe is the screen:
+   no mock content, overlay, zoom transform, or hidden controls. */
+.voyastay-device-stage{
+  display:grid;place-items:center;min-width:0;
+  padding:clamp(1.15rem,3vw,2rem) clamp(.8rem,3vw,2rem);
+  background:radial-gradient(ellipse at 50% 30%,#f1f5ee 0,#e3ebe0 62%,#d7e3d5 100%);
+}
+.voyastay-device-shell{
+  --device-bezel:8px;
+  position:relative;width:min(100%,414px);min-width:0;
+  padding:var(--device-bezel);border:1px solid #666d67;border-radius:40px;
+  background:linear-gradient(145deg,#545a55 0,#181b1b 10%,#111313 78%,#3b403d 100%);
+  box-shadow:0 18px 34px #233c3033,0 3px 8px #18332636,inset 0 0 0 1px #e6eee530;
+}
+.voyastay-device-shell::before,.voyastay-device-shell::after{
+  content:"";position:absolute;pointer-events:none;z-index:0;
+  background:#404540;border:1px solid #68706a;border-radius:3px;
+  width:3px;
+}
+.voyastay-device-shell::before{left:-3px;top:17%;height:10%}
+.voyastay-device-shell::after{right:-3px;top:23%;height:12%}
+.voyastay-device-screen{
+  position:relative;min-width:0;width:100%;aspect-ratio:390/844;
+  border-radius:31px;overflow:hidden;background:#f8faf8;
+  box-shadow:inset 0 0 0 1px #1114;
+}
+.voyastay-live-prototype .voyastay-device-screen iframe{
+  display:block;position:relative;width:100%;height:100%;max-width:100%;
+  border:0;background:#f8faf8;
+}
+.voyastay-live-prototype .voyastay-device-screen iframe:focus-visible{outline:3px solid #276c8c;outline-offset:-3px}
+@media(max-width:850px){.voyastay-device-stage{padding:1rem clamp(.8rem,3vw,1.3rem)}}
+@media(max-width:480px){.voyastay-device-stage{padding:.75rem .4rem}.voyastay-device-shell{--device-bezel:6px;border-radius:32px}.voyastay-device-screen{border-radius:24px}}
+@media(max-width:360px){.voyastay-device-stage{padding:.65rem .25rem}.voyastay-device-shell{--device-bezel:5px;border-radius:28px}.voyastay-device-screen{border-radius:21px}}
+
+/* The original Figma presentation may already display its own hardware frame.
+   Keep the surrounding shell unobtrusive: one proportional screen, no faux
+   buttons or second black bezel, sized against available viewport height. */
+.voyastay-prototype-split{grid-template-columns:minmax(0,1fr) minmax(0,.96fr)}
+.voyastay-live-prototype{width:min(100%,470px);justify-self:center}
+.voyastay-device-stage{padding:clamp(.65rem,1.4vw,1.2rem);background:radial-gradient(ellipse at 50% 30%,#f1f5ee 0,#e3ebe0 76%,#dce7da 100%)}
+.voyastay-device-shell{
+  --portrait-width:clamp(210px,calc(46.2vh - 98px),332px);
+  width:min(100%,var(--portrait-width));padding:0;border:1px solid #829587;
+  border-radius:clamp(24px,3vw,34px);background:#f8faf8;
+  box-shadow:0 12px 28px #233c3025,0 2px 6px #1833261a;
+}
+@supports(height:1svh){.voyastay-device-shell{--portrait-width:clamp(210px,calc(46.2svh - 98px),332px)}}
+.voyastay-device-shell::before,.voyastay-device-shell::after{display:none;content:none}
+.voyastay-device-screen{aspect-ratio:390/844;border-radius:inherit;box-shadow:none}
+.voyastay-live-prototype .voyastay-device-screen iframe{width:100%;height:100%;position:relative;background:#f8faf8}
+@media(max-width:850px){.voyastay-prototype-split{grid-template-columns:minmax(0,1fr);gap:1.5rem}.voyastay-live-prototype{width:min(100%,430px)}}
+
+/* The Figma embed may contain its own device chrome. The modern metal edge
+   is deliberately only a slim outer line; no duplicate bezel or fake cutout. */
+.voyastay-device-shell{border-color:#5a535b;background:linear-gradient(145deg,#7a7379,#302a32 45%,#151418);box-shadow:0 12px 28px #233c3033,0 2px 6px #18332625}

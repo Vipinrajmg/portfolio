@@ -1,0 +1,27 @@
+/* Case evidence: local to this page. Inherits approved site typography and hero treatment. */
+.evidence-facts {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(.65rem,2vw,1.3rem);margin:clamp(1.3rem,3vw,2.1rem) 0}
+.evidence-facts > div {min-width:0;background:#f8faf5;border:1px solid #d5dfd1;border-top:3px solid var(--case-accent,#37544b);border-radius:.85rem;padding:clamp(.95rem,2vw,1.5rem);box-shadow:0 12px 25px #28382f12,0 2px 6px #28382f0c}
+.evidence-facts dt {font-size:.76rem;letter-spacing:.085em;text-transform:uppercase;color:#46605b;font-weight:650;margin-bottom:.6rem}
+.evidence-facts dd {font-size:clamp(1.02rem,1.35vw,1.2rem);line-height:1.55;margin:0;text-wrap:pretty;color:#1c302c}
+.evidence-gallery {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(1.1rem,2.4vw,2rem);padding:0;margin:1.5rem 0 0}
+.evidence-frame {min-width:0;margin:0}
+.evidence-frame a {display:flex;align-items:flex-start;justify-content:center;min-width:0;background:#e8eee8;border:1px solid #d7dfd7;border-radius:.9rem;overflow:hidden;padding:.85rem;box-shadow:0 8px 18px #29382e14;transition:box-shadow .25s ease,transform .25s ease}
+.evidence-frame a:hover {box-shadow:0 14px 28px #29382e22;transform:translateY(-2px)}
+.evidence-frame img {display:block;width:100%;height:auto;max-height:34rem;object-fit:contain;object-position:top center;margin:auto auto 0}
+.evidence-frame figcaption {margin-top:.7rem;line-height:1.55;display:grid;gap:.22rem}
+.evidence-frame strong {font-size:1.04rem;line-height:1.45;color:#1f3630}
+.evidence-frame figcaption span {font-size:.96rem;color:var(--muted);text-wrap:pretty}
+.evidence-gallery.phone-gallery {grid-template-columns:repeat(4,minmax(0,1fr));align-items:start}
+.evidence-gallery.phone-gallery .evidence-frame a {background:linear-gradient(130deg,#dbe4df,#f3f5ef)}
+.evidence-gallery.phone-gallery .evidence-frame img {max-height:31rem;width:auto;max-width:100%;border-radius:.65rem}
+.evidence-gallery.two-gallery {grid-template-columns:repeat(2,minmax(0,1fr));max-width:53rem}
+.evidence-source {font-size:.88rem;color:#436055;max-width:70ch;margin:1.2rem 0 0;line-height:1.6;text-wrap:pretty}
+.evidence-case .studio-columns article {box-shadow:0 8px 22px #26362d12}
+.evidence-case .studio-steps h3 {text-wrap:balance}.evidence-case .studio-steps p {text-wrap:pretty}
+@media (max-width:800px){.evidence-gallery.phone-gallery,.evidence-gallery {grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:540px){.evidence-facts,.evidence-gallery,.evidence-gallery.phone-gallery,.evidence-gallery.two-gallery{grid-template-columns:minmax(0,1fr)}.evidence-frame img{max-height:32rem}.evidence-frame{max-width:100%}.evidence-gallery .evidence-frame a{padding:.8rem}}
+@media (prefers-reduced-motion:reduce){.evidence-frame a{transition:none}.evidence-frame a:hover{transform:none}}
+ .abstract-hero{margin:0;min-width:0}.abstract-dashboard{background:linear-gradient(145deg,#141f24,#25404a);border:1px solid #65808b;border-radius:1.25rem;padding:clamp(1.1rem,3.8vw,2rem);min-width:0;color:#d9ece7;box-shadow:0 1.5rem 3rem #0005}.abstract-dashboard>span{display:block;font:600 .72rem/1.5 var(--sans);letter-spacing:.1em;color:#a6c8c0;margin-bottom:1.2rem}.abstract-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.5rem}.abstract-metrics>b{border-radius:.5rem;border:1px solid #608083;background:#263e47;min-width:0;padding:1rem .45rem;font:600 clamp(.7rem,1.3vw,.93rem) var(--sans);text-align:center;overflow-wrap:anywhere}.abstract-range{display:flex;align-items:flex-end;justify-content:space-between;gap:.8rem;height:clamp(6rem,14vw,10rem);padding-top:1.3rem}.abstract-range>i{flex:1;background:linear-gradient(#b5d4cb,#54847f);border-radius:.4rem .4rem 0 0;height:70%;opacity:.85}.abstract-range>i:nth-child(2){height:45%}.abstract-range>i:nth-child(3){height:80%}.abstract-range>i:nth-child(4){height:62%}.abstract-range>i:nth-child(5){height:95%}.abstract-line{background:#668282;height:.55rem;width:86%;margin-top:1rem;border-radius:.2rem;opacity:.5}.abstract-line.short{width:63%}
+/* Prefer balanced line endings on concise case-study copy. */
+body:has(.evidence-case) .case-intro,.evidence-case :is(.studio-heading,.studio-columns,.studio-steps,.case-perspective) p,.evidence-facts dd,.evidence-frame figcaption :is(strong,span),.evidence-source {text-wrap:balance}
+.evidence-frame figcaption {font-family:var(--sans);font-weight:500;line-height:1.55}.evidence-frame figcaption span {font-weight:400}

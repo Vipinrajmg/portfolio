@@ -1,0 +1,4 @@
+/* Visible alternate portfolio link, separate from social profile icons. */
+.footer-earlier-portfolio{display:inline-flex;align-items:center;justify-content:space-between;gap:1rem;min-height:44px;max-width:100%;margin-top:1.15rem;padding:.7rem 1rem;border:1px solid #c0d0b3;border-radius:.5rem;background:#d8e6c8;color:#173b29!important;font:700 1rem/1.45 var(--sans);text-decoration:none;text-wrap:pretty;box-shadow:0 6px 15px #101f1830}
+.footer-earlier-portfolio:hover,.footer-earlier-portfolio:focus-visible{background:#e8f1db;color:#122d20!important;text-decoration:none}
+.footer-earlier-portfolio:focus-visible{outline:3px solid #e8f1db;outline-offset:3px}

@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en-IE">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#e8efe3">
+  <meta name="description" content="FORMA 3D: a local-first native macOS prototype that turns AI-planned descriptions into editable 3D geometry.">
+  <title>FORMA 3D | Vipin Raj MG</title>
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="../hotel-booking/case-study.css?v=20261227-cinematic">
+  <link rel="stylesheet" href="../project-process.css">
+  <script src="../app.js" defer></script>
+  <link rel="stylesheet" href="../shared-case-layout.css">
+  <link rel="stylesheet" href="../case-presentations.css">
+  <link rel="stylesheet" href="forma.css?v=20261227-cinematic">
+  <script src="../project-carousel.js" defer></script>
+<link rel="stylesheet" href="../ia-diagrams.css">
+</head>
+<body id="top" class="forma-case">
+<a class="skip" href="#main">Skip to content</a>
+<header class="shell topbar case-topbar">
+  <a class="brand" href="../">Vipin Raj MG</a>
+  <a class="case-back" href="../#work">Back to selected work</a>
+</header>
+<main class="shell" id="main">
+  <section class="case-hero forma-hero" aria-labelledby="case-title">
+    <div>
+      <p class="eyebrow">Product design case study · Native macOS prototype · 2026</p>
+      <h1 id="case-title">FORMA 3D</h1>
+      <p class="forma-hero-lead">From a description to editable 3D geometry.</p>
+      <p class="case-intro">I designed a local-first 3D workspace that lets creators ask for an object in plain language, inspect the generated parts and refine them using familiar modelling controls. Apple Intelligence plans the geometry on supported Macs; FORMA builds and edits the mesh locally.</p>
+      <a class="pill work-action" href="#screens">Explore the actual interface</a>
+    </div>
+    <figure class="project-case-art forma-hero-figure">
+      <div class="forma-hero-art"><div class="forma-hero-grid" aria-hidden="true"></div><div class="forma-hero-display"><img src="../assets/forma-evidence/forma-monitor-native.png" alt="Genuine FORMA macOS screenshot with locally generated monitor geometry and its screen selected in the viewport" decoding="async" width="3456" height="2070"></div></div>
+      <figcaption>Working macOS prototype · In development · Live demo available on request. Native capture from an earlier build.</figcaption>
+    </figure>
+  </section>
+  <dl class="forma-role">
+    <div><dt>My role</dt><dd>Independent product and UX designer</dd></div>
+    <div><dt>Focus</dt><dd>AI interaction, 3D workflow, spatial navigation</dd></div>
+    <div><dt>Project</dt><dd>Personal product exploration, 2026</dd></div>
+    <div><dt>Status</dt><dd>Working native prototype · Not publicly released</dd></div>
+  </dl>
+  <nav class="studio-contents" data-sticky-nav aria-label="Case study chapters">
+      <a href="#presentation">Challenge</a><a href="#workflow">Workflow</a><a href="#decisions">Design decisions</a><a href="#screens">Actual interface</a><a href="#outputs">Model outputs</a><a href="#information-architecture">Information architecture</a><a href="#ux-review">Validation &amp; next steps</a>
+  </nav>
+
+  <section class="section studio-chapter forma-chapter" id="presentation" aria-labelledby="presentation-title">
+    <div class="studio-heading"><p class="eyebrow">01 · Design context</p><h2 id="presentation-title">Make the first shape easier to create</h2><p>As a designer exploring 3D, I wanted to turn a simple description into a starting object without losing familiar modelling controls. Early natural-language requests depended on predefined procedural results. A prompt such as “monitor” could fail or produce a poor approximation. I treated that as a design problem: make the result editable, explain what happened, and let the creator refine it.</p></div>
+    <div class="forma-question"><p class="eyebrow">How might we?</p><p>Let creators express an idea in everyday language and still work with the resulting geometry themselves?</p></div>
+    <div class="studio-columns">
+      <article><h3>Who it’s for</h3><p>Designers, visual storytellers, beginners and anyone exploring a simple 3D composition before refining it in a modelling workflow.</p></article>
+      <article><h3>Design boundaries</h3><p>Make the app local-first, keep generated geometry inspectable and editable, and explicitly communicate where an approximation may need improvement. This is a working product exploration, not a fully validated research claim.</p></article>
+    </div>
+  </section>
+
+  <section class="section studio-chapter forma-chapter" id="workflow" aria-labelledby="workflow-title">
+    <div class="studio-heading"><p class="eyebrow">02 · Interaction model</p><h2 id="workflow-title">Prompt, plan, build, refine</h2><p>Rather than fetch a finished object for a generic prompt, FORMA interprets the description as connected parts and constructs new editable polygon geometry. This keeps the creator involved.</p></div>
+    <div class="forma-process" aria-label="Local generation flow">
+      <article><span>01</span><strong>Ask</strong><p>Describe the object in plain language; dimensions or an optional reference image can guide the approximation.</p></article>
+      <article><span>02</span><strong>Interpret</strong><p>Apple Intelligence proposes a structured geometric part plan on-device.</p></article>
+      <article><span>03</span><strong>Construct</strong><p>FORMA validates the plan and lays out editable meshes locally.</p></article>
+      <article><span>04</span><strong>Refine</strong><p>Inspect parts, select or transform them, then save or export a model.</p></article>
+    </div>
+    <p class="forma-note">No extra AI model download or cloud-based mesh-generation service is required for the demonstrated local creation path. Online asset browsing is a separate optional feature.</p>
+  </section>
+
+  <section class="section studio-chapter forma-chapter" id="decisions" aria-labelledby="decisions-title">
+    <div class="studio-heading"><p class="eyebrow">03 · Design decisions</p><h2 id="decisions-title">Keep the viewport, scene and properties connected</h2><p>I used a recognisable three-panel workspace: a scene hierarchy for named parts, a central 3D viewport for interaction, and an inspector for selected geometry and measurements.</p></div>
+    <div class="forma-decisions">
+      <article><p class="eyebrow">01 · Understand</p><h3>See what was built</h3><p>Expose generated components in the scene explorer, rather than producing a single opaque result. Make the active object and its dimensions visible in the inspector.</p></article>
+      <article><p class="eyebrow">02 · Navigate</p><h3>Keep familiar controls</h3><p>Use direct selection, drag-box and Shift multi-selection, click-away deselection, view orientation and compact transform handles. Orbit around the selected object with Option-right-drag and use a thin line grid for spatial context.</p></article>
+      <article><p class="eyebrow">03 · Be honest</p><h3>Show the limits</h3><p>Give progress and completion feedback. Keep a generated result editable even when it needs refinement, and avoid presenting a failed or unsupported request as a finished object.</p></article>
+    </div>
+    <div class="forma-build-note"><div><p class="eyebrow">Implementation</p><h3>Design to working prototype</h3><p>I led the interaction design, workflow and requirements. I used ChatGPT to assist with implementing and testing the native application in Xcode. Iteration involved checking the result on my Mac, identifying geometry or interaction failures and refining the requirements, rather than generating a finished application in one prompt.</p></div><div><p class="eyebrow">Local-first</p><h3>AI assists the modeller</h3><p>Apple Intelligence, via Apple’s Foundation Models framework, plans parts locally. A Swift geometry engine validates dimensions, attachment relationships and topology before creating editable meshes in a SwiftUI/SceneKit workspace. ChatGPT assisted development; it is not the app’s generation engine.</p></div></div>
+  </section>
+
+  <section class="section studio-chapter forma-chapter" id="screens" aria-labelledby="screens-title">
+    <div class="studio-heading"><p class="eyebrow">04 · Working prototype</p><h2 id="screens-title">Real interface, real geometry</h2><p>These are window captures from native builds on my Mac, not generated interface mockups. They document earlier steps in the prototype’s development; the final build includes further navigation and geometry improvements.</p></div>
+    <div class="forma-screen-grid">
+      <figure class="forma-screen">
+        <a href="../assets/forma-evidence/forma-generation-native.png" target="_blank" rel="noopener" aria-label="View full-size native generation screenshot"><img src="../assets/forma-evidence/forma-generation-native.png" loading="lazy" decoding="async" alt="Native Create with FORMA AI dialog reporting four newly generated editable parts from the monitor prompt"></a>
+        <figcaption><strong>01 · Describe and generate</strong><span>Native generation feedback identifies four editable parts. FORMA constructs the connected polygon meshes locally rather than substituting an existing online model.</span></figcaption>
+      </figure>
+      <figure class="forma-screen">
+        <a href="../assets/forma-evidence/forma-monitor-native.png" target="_blank" rel="noopener" aria-label="View full-size native monitor screenshot"><img src="../assets/forma-evidence/forma-monitor-native.png" loading="lazy" decoding="async" alt="Generated desktop monitor with base, neck, housing and screen listed in the native scene explorer, screen selected and dimensions shown"></a>
+        <figcaption><strong>02 · Inspect and refine</strong><span>The dimensioned monitor request produced a recognisable approximation with base, neck, housing and screen as four separate parts. The screenshot shows the selected screen and editable properties.</span></figcaption>
+      </figure>
+    </div>
+    <div class="forma-iteration">
+      <figure class="forma-screen"><a href="../assets/forma-evidence/forma-early-bridge-native.png" target="_blank" rel="noopener" aria-label="View full-size early bridge generation screenshot"><img src="../assets/forma-evidence/forma-early-bridge-native.png" loading="lazy" decoding="async" alt="Early native bridge approximation with a long horizontal span, three piers and incorrect solid opening objects"></a><figcaption><strong>Early bridge iteration</strong><span>Native screenshot before the structural geometry improvements.</span></figcaption></figure>
+      <div><p class="eyebrow">Iteration, not a perfect result</p><h3>When the interpretation was wrong</h3><p>An early bridge attempt built a recognisable span but represented empty openings as solid pieces. I identified that problem and refined the engine to preserve open spaces, improve proportions and support repeated, hollow and truss-like structures.</p><p>The later native QA run generated a five-part open-truss bridge, saved and reopened the model, and exported it as GLB. The exported sample below is from that later test, not the earlier screenshot.</p></div>
+    </div>
+  </section>
+
+  <section class="section studio-chapter forma-chapter" id="outputs" aria-labelledby="outputs-title">
+    <div class="studio-heading"><p class="eyebrow">05 · Model outputs</p><h2 id="outputs-title">Take the generated geometry into a 3D workflow</h2><p>The following GLB files are actual exports from native generation tests on my Mac. They can be inspected in a compatible 3D application; they are editable approximations, not production-ready or physically certified assets. Model counts refer to the specific QA outputs.</p></div>
+    <div class="forma-outputs">
+      <article class="forma-output"><p class="eyebrow">Native GLB export</p><h3>Desktop monitor</h3><div class="forma-output-meta"><span>4 parts</span><span>32 vertices</span><span>24 polygons</span></div><p>A basic manufactured object generated from a dimensioned request, with individually editable parts.</p><a class="pill work-action" href="../assets/forma-evidence/forma-monitor.glb" download="FORMA-Desktop-Monitor.glb">Download monitor GLB</a></article>
+      <article class="forma-output"><p class="eyebrow">Native GLB export</p><h3>Open-truss bridge</h3><div class="forma-output-meta"><span>5 parts</span><span>152 vertices</span><span>122 faces</span></div><p>A later structural-generation test with a continuous deck, two hollow supports and two open truss rails.</p><a class="pill work-action" href="../assets/forma-evidence/forma-open-truss-bridge.glb" download="FORMA-Open-Truss-Bridge.glb">Download bridge GLB</a></article>
+    </div>
+    <p class="forma-note">The samples were generated, saved, reopened and exported on the local QA path. See the app screenshots above for the interface evidence. The monitor export came from a separate native test using the same structured-geometry approach.</p>
+  </section>
+
+  <section class="section studio-chapter" id="information-architecture" aria-labelledby="ia-title"><div class="studio-heading"><p class="eyebrow">Product structure</p><h2 id="ia-title">A connected 3D workspace</h2><p>The native workspace keeps creative actions in the primary navigation and the inspector contextual.</p></div><figure class="ia-flow ia-dense" aria-labelledby="forma-ia-caption"><figcaption id="forma-ia-caption">Connected information architecture · native workspace and context inspector</figcaption><ul class="ia-tree"><li><div class="ia-node ia-root"><span class="ia-kind">macOS workspace</span><strong>FORMA 3D</strong></div><ul class="ia-spread" style="--ia-columns:7"><li><div class="ia-node ia-primary"><span class="ia-kind">Workspace</span><strong>Create</strong></div><ul><li><div class="ia-node ia-primary"><span class="ia-kind">Workspace</span><strong>AI assistant</strong></div><ul><li><div class="ia-node ia-leaf"><strong>Create / Edit / Compare options</strong></div></li><li><div class="ia-node ia-leaf"><strong>Reference image</strong></div></li><li><div class="ia-node ia-leaf"><strong>Generate / refine local geometry</strong></div></li></ul></li><li><div class="ia-node ia-leaf"><strong>Primitives</strong></div></li><li><div class="ia-node ia-leaf"><strong>Room stage</strong></div></li></ul></li><li><div class="ia-node ia-primary"><span class="ia-kind">Workspace</span><strong>Library</strong></div><ul><li><div class="ia-node ia-leaf"><strong>Search / download CC0 assets</strong></div></li><li><div class="ia-node ia-leaf"><strong>Import asset</strong></div></li></ul></li><li><div class="ia-node ia-primary"><span class="ia-kind">Workspace</span><strong>Model</strong></div><ul><li><div class="ia-node ia-primary"><span class="ia-kind">Workspace</span><strong>Viewport</strong></div><ul><li><div class="ia-node ia-leaf"><strong>Object / Vertex / Edge / Face</strong></div></li><li><div class="ia-node ia-leaf"><strong>Select / Move / Rotate / Scale</strong></div></li><li><div class="ia-node ia-leaf"><strong>Camera views / frame selection</strong></div></li></ul></li><li><div class="ia-node ia-leaf"><strong>Scene objects</strong></div></li></ul></li><li><div class="ia-node ia-primary"><span class="ia-kind">Workspace</span><strong>Materials</strong></div><ul><li><div class="ia-node ia-leaf"><strong>Material inspector</strong></div></li><li><div class="ia-node ia-leaf"><strong>Texture / surface settings</strong></div></li></ul></li><li><div class="ia-node ia-primary"><span class="ia-kind">Workspace</span><strong>Animate</strong></div><ul><li><div class="ia-node ia-leaf"><strong>Rig character</strong></div></li><li><div class="ia-node ia-leaf"><strong>Motion timeline</strong></div></li></ul></li><li><div class="ia-node ia-primary"><span class="ia-kind">Workspace</span><strong>Export</strong></div><ul><li><div class="ia-node ia-leaf"><strong>USDZ / GLB</strong></div></li><li><div class="ia-node ia-leaf"><strong>OBJ / USDA / STL</strong></div></li><li><div class="ia-node ia-leaf"><strong>Viewport PNG</strong></div></li></ul></li><li><div class="ia-node ia-primary"><span class="ia-kind">Navigation grouping</span><strong>Other rail actions</strong></div><ul><li><div class="ia-node ia-primary"><span class="ia-kind">Workspace</span><strong>Scene</strong></div><ul><li><div class="ia-node ia-leaf"><strong>Scene explorer</strong></div></li></ul></li><li><div class="ia-node ia-primary"><span class="ia-kind">Workspace</span><strong>Lights</strong></div><ul><li><div class="ia-node ia-leaf"><strong>Lighting inspector</strong></div></li></ul></li><li><div class="ia-node ia-primary"><span class="ia-kind">Workspace</span><strong>Camera</strong></div><ul><li><div class="ia-node ia-leaf"><strong>Camera inspector</strong></div></li></ul></li><li><div class="ia-node ia-leaf"><strong>Help</strong></div></li></ul></li></ul></li></ul><p class="ia-caption">The left rail is the primary workflow; contextual inspector and viewport controls depend on the active tool. Polygon export and mannequin/rig support differ; local geometry is an approximation, not arbitrary photorealistic mesh generation.</p></figure></section>
+<section class="section studio-chapter forma-chapter" id="ux-review" aria-labelledby="ux-review-title">
+    <div class="studio-heading"><p class="eyebrow">06 · Test &amp; reflect</p><h2 id="ux-review-title">What works, and what still needs refinement</h2><p>The product challenge is not simply generating something that looks like an object. It is making a useful starting geometry, providing clear control and helping the creator recognise when the approximation is wrong.</p></div>
+    <div class="studio-columns">
+      <article><h3>Verified in native QA</h3><p>Native build and regression checks passed: local generation, save/reopen, GLB export, multi-selection, separate assembly placement, selected-orbit behaviour, and imported texture/material preservation.</p></article><article><h3>Idle efficiency</h3><p>Continuous rendering and unnecessary timer updates were removed. In brief Mac process samples the idle app changed from about 9–12% CPU to 0–0.1%; thermal state was nominal. This is not a measured battery-life or sustained thermal claim.</p></article>
+      <article><h3>Current limitations</h3><p>Organic forms, people, animals, fine topology and photorealistic detail remain unreliable. Reference images can guide interpretation but do not guarantee accurate reconstruction; physically engineered structures require separate professional validation. This is not a general-purpose text-to-3D model.</p></article>
+      <article><h3>Next usability test</h3><p>Ask a creator to generate a simple object from a prompt, select and modify a part, frame it in the viewport and export it. Observe whether progress, selection and editing remain understandable without guidance.</p></article>
+      </div>
+    <p class="forma-note"><strong>Development status:</strong> Working native prototype, still in development. Not submitted to the App Store or publicly released. A live demonstration is available on request.</p>
+  </section>
+
+</main>
+<section class="shell section related-work" aria-labelledby="related-work-title">
+  <div class="related-heading">
+    <div><p class="eyebrow">Keep exploring</p><h2 id="related-work-title">More selected work</h2></div>
+    <div class="related-actions"><a class="inline-link" href="../#work">View all work</a><button type="button" class="related-arrow" data-related-prev aria-label="Show previous projects" disabled><span aria-hidden="true">←</span></button><button type="button" class="related-arrow" data-related-next aria-label="Show next projects"><span aria-hidden="true">→</span></button></div>
+  </div>
+  <div class="related-viewport" data-related-viewport tabindex="0" aria-label="Project cards; swipe or scroll horizontally">
+    <div class="related-track">
+      <a class="related-card" href="../ux-research-studio/">
+        <img src="../assets/private-project.svg" alt="" loading="lazy" decoding="async">
+        <span><strong>UX Research Studio</strong><small>Private case study · available on request</small></span>
+      </a>
+      <a class="related-card" href="../hotel-booking/">
+        <img src="../assets/voyastay-hero-reference.webp" alt="" loading="lazy" decoding="async">
+        <span><strong>Voyastay</strong><small>Hotel booking · UX case study</small></span>
+      </a>
+      <a class="related-card" href="../avora/">
+        <img src="../assets/avora-preview.webp" alt="" loading="lazy" decoding="async">
+        <span><strong>Avora Bank</strong><small>Responsive banking · UI design</small></span>
+      </a>
+      <a class="related-card" href="../onetouch/">
+        <img src="../assets/onetouch.webp" alt="" loading="lazy" decoding="async">
+        <span><strong>OneTouch</strong><small>Admin portal · Web and iPad</small></span>
+      </a>
+      <a class="related-card" href="../nature-nest/">
+        <img src="../assets/nature-nest.webp" alt="" loading="lazy" decoding="async">
+        <span><strong>Nature Nest</strong><small>Business performance · Dashboard UI concept</small></span>
+      </a>
+      <a class="related-card" href="../story-locator/">
+        <img src="../assets/story-locator.webp" alt="" loading="lazy" decoding="async">
+        <span><strong>Story Locator</strong><small>Film location-scouting · Design concept</small></span>
+      </a>
+      <a class="related-card" href="../storystudio/">
+        <img src="../assets/private-project.svg" alt="" loading="lazy" decoding="async">
+        <span><strong>CineDove</strong><small>Private case study · available on request</small></span>
+      </a>
+      <a class="related-card" href="../streamvault/">
+        <img src="../assets/streamvault.webp" alt="" loading="lazy" decoding="async">
+        <span><strong>StreamVault</strong><small>Media library · Product concept</small></span>
+      </a>
+      <a class="related-card" href="../studioprompter/">
+        <img src="../assets/private-project.svg" alt="" loading="lazy" decoding="async">
+        <span><strong>StudioPrompter</strong><small>Private case study · available on request</small></span>
+      </a>
+      <a class="related-card" href="../careflow/">
+        <img src="../assets/private-project.svg" alt="" loading="lazy" decoding="async">
+        <span><strong>CareFlow</strong><small>Private case study · available on request</small></span>
+      </a>
+    </div>
+  </div>
+</section>
+<footer class="site-footer" id="contact">
+  <div class="shell site-footer-inner">
+    <div class="footer-main">
+      <div class="footer-signoff">
+        <p class="eyebrow">Have a project in mind?</p>
+        <h2>Let’s make it<br><em>thoughtful.</em></h2>
+        <a class="footer-email" href="mailto:mgvipinraj@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg><span>Get in touch</span></a>
+      </div>
+      <div class="footer-details">
+        <p class="footer-name">Vipin Raj MG</p><p class="footer-role">Product designer · Dublin, Ireland</p>
+        <nav class="footer-nav" aria-label="Footer navigation"><a href="../#work">Selected work</a><a href="../#resume">Experience</a><a href="../#about">About</a><a href="#top">Back to top</a></nav>
+        <nav class="footer-socials" aria-label="Social profiles">
+          <a href="https://www.linkedin.com/in/vipinrajmg/" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9v10M5 5v.1M10 19v-6a4 4 0 0 1 8 0v6M10 10v9"/></svg><span>LinkedIn</span></a>
+          <a href="https://www.behance.net/mgvipinraj" aria-label="Behance"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h8a3 3 0 0 1 0 6H3zm0 6h9a3.5 3.5 0 0 1 0 7H3zm13-5h5m-6 7h7a3.5 3.5 0 0 0-7 0Zm0 0a3.5 3.5 0 0 0 6 2"/></svg><span>Behance</span></a>
+          <a href="https://www.instagram.com/mgvipinraj/" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg><span>Instagram</span></a>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-bottom"><span>© <span class="current-year">2026</span> Vipin Raj MG</span><span>Designed with care in Dublin</span></div>
+  </div>
+</footer>
+
+</body>
+</html>

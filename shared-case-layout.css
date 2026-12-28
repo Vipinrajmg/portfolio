@@ -1,0 +1,58 @@
+.studio-contents {
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  gap: .55rem 1.6rem;
+  padding-block: 1rem;
+  border-top: 1px solid var(--line);
+}
+.studio-contents a { padding-block: .25rem; font-weight: 600; }
+.studio-heading { max-width: 49rem; margin-bottom: clamp(1.5rem, 3vw, 2.5rem); }
+.studio-heading p:not(.eyebrow), .studio-columns p, .studio-steps p, .studio-frame span, .studio-note { color: var(--muted); }
+.studio-chapter h2 { font-size: clamp(2.4rem, 5vw, 4.5rem); }
+.studio-chapter h3 { font-size: clamp(1.45rem, 2.5vw, 2rem); margin-bottom: .55rem; }
+.studio-columns, .studio-gallery, .studio-steps {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(1rem, 3vw, 2rem);
+}
+.studio-columns article, .studio-steps li, .studio-example {
+  padding: clamp(1rem, 2.5vw, 1.75rem);
+  border: 1px solid var(--line);
+  border-radius: .75rem;
+  background: #f3f6ef;
+}
+.studio-steps { list-style: none; padding: 0; margin: 0; counter-reset: studio-step; }
+.studio-steps li { counter-increment: studio-step; }
+.studio-steps li::before {
+  content: counter(studio-step, decimal-leading-zero);
+  display: block;
+  margin-bottom: .65rem;
+  color: var(--muted);
+  font-weight: 650;
+  font-variant-numeric: tabular-nums;
+}
+.studio-example { margin-top: clamp(1.5rem, 4vw, 2.5rem); background: #dae5d1; }
+.studio-example dl { display: grid; grid-template-columns: 1fr .8fr 1.4fr; gap: 1.25rem; margin-block: 1.2rem; }
+.studio-example dt { font-weight: 650; }
+.studio-example dd { margin: .3rem 0 0; }
+.studio-note { font-size: .9rem; }
+.studio-gallery { margin-top: clamp(1.25rem, 3vw, 2rem); }
+.studio-frame { min-width: 0; }
+.studio-placeholder, .studio-frame img {
+  aspect-ratio: 16 / 10;
+  border: 1px dashed var(--line);
+  border-radius: .75rem;
+}
+.studio-placeholder {
+  display: grid;
+  place-items: center;
+  background: #eff4eb;
+  color: var(--muted);
+}
+.studio-frame img { height: auto; object-fit: contain; background: #eff4eb; }
+.studio-frame figcaption { padding-block: .65rem; }
+.studio-frame figcaption span { display: block; font-size: .94rem; }
+@media (max-width: 640px) {
+  .studio-columns, .studio-gallery, .studio-steps, .studio-example dl { grid-template-columns: minmax(0, 1fr); }
+}
+

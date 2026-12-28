@@ -1,0 +1,163 @@
+.case-presentation {
+  --case-accent: #48604f;
+  --case-wash: #e0e9dc;
+}
+.case-presentation .studio-contents { border-bottom: 2px solid var(--case-accent); }
+.case-presentation .studio-contents a { color: var(--case-accent); }
+.case-presentation .studio-placeholder { background: var(--case-wash); }
+.case-perspective {
+  background: var(--case-wash);
+  border-inline-start: 3px solid var(--case-accent);
+  margin-top: 1.5rem;
+  padding: clamp(1rem, 3vw, 2rem);
+}
+.case-perspective p { max-width: 68ch; }
+.case-presentation .studio-steps { margin-top: 1.25rem; }
+.case-presentation .studio-steps li::before { color: var(--case-accent); }
+.case-presentation #ux-review .studio-columns { grid-template-columns: minmax(0, 46rem); }
+.case-presentation[data-case="onetouch"] { --case-accent: #445d37; --case-wash: #e1ead7; }
+[data-case="onetouch"] .studio-steps { grid-template-columns: 1fr; gap: 0; }
+[data-case="onetouch"] .studio-steps li {
+  position: relative;
+  padding-inline-start: 4rem;
+  border-width: 0 0 1px;
+  border-radius: 0;
+  background: transparent;
+}
+[data-case="onetouch"] .studio-steps li::before { position: absolute; left: 1rem; top: 1.2rem; }
+.case-presentation[data-case="story-locator"] { --case-accent: #315f55; --case-wash: #dcebe2; }
+[data-case="story-locator"] #screens .studio-frame:first-child .studio-placeholder {
+  background-color: var(--case-wash);
+  background-image: linear-gradient(#315f5522 1px, transparent 1px), linear-gradient(90deg, #315f5522 1px, transparent 1px);
+  background-size: 2rem 2rem;
+}
+.case-presentation[data-case="nature-nest"] { --case-accent: #51612f; --case-wash: #e7edd8; }
+[data-case="nature-nest"] #screens .studio-frame { max-width: 16rem; }
+[data-case="nature-nest"] #screens .studio-placeholder { aspect-ratio: 4 / 6; border-radius: 1.5rem; }
+.case-presentation[data-case="storystudio"] { --case-accent: #395778; --case-wash: #dde8ee; }
+[data-case="storystudio"] #screens {
+  background: #14253a;
+  color: #f3f6fa;
+  padding-inline: clamp(1rem, 4vw, 3rem);
+}
+[data-case="storystudio"] #screens .studio-frame span { color: #d6e2ef; }
+[data-case="storystudio"] #screens .studio-placeholder { aspect-ratio: 1.85; }
+.case-presentation[data-case="streamvault"] { --case-accent: #305d75; --case-wash: #ddebf1; }
+[data-case="streamvault"] #screens .studio-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+[data-case="streamvault"] #screens .studio-frame:last-child { grid-column: 1 / -1; }
+[data-case="streamvault"] #screens .studio-frame:last-child .studio-placeholder { aspect-ratio: 2.25; }
+.case-presentation[data-case="forma"] { --case-accent: #4c5965; --case-wash: #e1e8eb; }
+[data-case="forma"] #wireframes {
+  background: #e1e8eb;
+  padding-inline: clamp(1rem, 4vw, 3rem);
+}
+[data-case="forma"] #wireframes .project-wireframe { border-top-color: #627686; }
+.case-presentation[data-case="studioprompter"] { --case-accent: #8b4938; --case-wash: #f0e6df; }
+[data-case="studioprompter"] #screens .studio-frame:nth-child(3) .studio-placeholder { aspect-ratio: 16 / 7; }
+[data-case="studioprompter"] .studio-steps li { border-top: 3px solid var(--case-accent); }
+.case-presentation[data-case="careflow"] { --case-accent: #38615b; --case-wash: #dfece7; }
+[data-case="careflow"] #ux-review { background: var(--case-wash); padding-inline: clamp(1rem, 4vw, 3rem); }
+[data-case="careflow"] .studio-steps li { background: transparent; border-radius: 0; border-width: 0 0 1px; }
+.case-presentation[data-case="avora"] { --case-accent: #0e5a5f; --case-wash: #dcebe8; }
+[data-case="avora"] #screens .studio-frame:last-child { border-top: 2px solid #b49f79; padding-top: 1rem; }
+.case-presentation[data-case="hotel-booking"] { --case-accent: #8b4a39; --case-wash: #f0e6db; }
+[data-case="hotel-booking"] #screens .studio-frame { max-width: 17rem; }
+[data-case="hotel-booking"] #screens .studio-placeholder { aspect-ratio: 9 / 15; border-radius: 1.5rem; }
+
+@media (min-width: 760px) {
+  [data-case="story-locator"] #screens .studio-gallery { grid-template-columns: 1.5fr 1fr 1fr; }
+  [data-case="story-locator"] #screens .studio-frame:first-child { grid-row: span 2; }
+  [data-case="story-locator"] #screens .studio-frame:first-child .studio-placeholder { aspect-ratio: 4 / 5; }
+  [data-case="nature-nest"] #screens .studio-gallery, [data-case="hotel-booking"] #screens .studio-gallery { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  [data-case="storystudio"] #screens .studio-gallery { grid-template-columns: 1fr 1.25fr; }
+  [data-case="streamvault"] #screens .studio-gallery, [data-case="avora"] #screens .studio-gallery { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  [data-case="avora"] #screens .studio-frame:last-child { grid-column: 1 / -1; }
+  [data-case="avora"] #screens .studio-frame:last-child .studio-placeholder { aspect-ratio: 3; }
+  [data-case="forma"] #screens .studio-gallery { grid-template-columns: 1.35fr 1fr; }
+  [data-case="studioprompter"] #screens .studio-frame:nth-child(3) { grid-column: 1 / -1; }
+  [data-case="careflow"] #workflow .studio-steps { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+@media (max-width: 640px) {
+  [data-case="streamvault"] #screens .studio-gallery { grid-template-columns: 1fr; }
+}
+
+/* Shared editorial rhythm for project case studies only.
+   The approved home page and the research-case experience use their own styles. */
+body:not(.research-case):has(.case-hero) .case-topbar { gap: .55rem 1.15rem; }
+body:not(.research-case):has(.case-hero) .case-topbar > a {
+  display: inline-flex; align-items: center; min-height: 44px;
+}
+body:not(.research-case):has(.case-hero) .case-hero {
+  padding-block: clamp(2rem, 5vw, 4.5rem);
+}
+body:not(.research-case):has(.case-hero) .case-hero h1 {
+  font-size: clamp(2.7rem, 6vw, 5.5rem);
+  line-height: 1.02; letter-spacing: -.037em; text-wrap: balance;
+  margin-block: .2em .32em; overflow-wrap: anywhere;
+}
+body:not(.research-case):has(.case-hero) .case-intro {
+  font-size: clamp(1.05rem, .99rem + .25vw, 1.2rem);
+  line-height: 1.65; max-width: 56ch;
+}
+body:not(.research-case):has(.case-hero) .studio-contents[data-sticky-nav] {
+  min-width: 0; gap: clamp(.35rem, 1.5vw, 1.2rem);
+  padding-block: .45rem; scrollbar-width: thin; scrollbar-color: #819781 transparent;
+}
+body:not(.research-case):has(.case-hero) .studio-contents[data-sticky-nav] a {
+  display: inline-flex; align-items: center; min-height: 44px;
+  padding-inline: .65rem; font-size: .95rem;
+}
+body:not(.research-case):has(.case-hero) .studio-chapter,
+body:not(.research-case):has(.case-hero) .story-chapter {
+  padding-block: clamp(2.65rem, 5.5vw, 4.75rem);
+}
+body:not(.research-case):has(.case-hero) :is(.studio-chapter,.story-chapter,.project-process,.avora-detail,.avora-flow,.case-documents) h2 {
+  font-size: clamp(2.1rem, 4.2vw, 3.65rem);
+  line-height: 1.12; letter-spacing: -.033em; text-wrap: balance;
+  margin-bottom: .42em; max-width: 28ch;
+}
+body:not(.research-case):has(.case-hero) :is(.studio-chapter,.story-chapter,.project-process) h3 {
+  font-size: clamp(1.35rem, 2.3vw, 1.95rem);
+  line-height: 1.22; letter-spacing: -.025em;
+  margin-bottom: .6rem;
+}
+body:not(.research-case):has(.case-hero) .studio-heading {
+  margin-bottom: clamp(1.65rem, 3.2vw, 2.55rem);
+}
+body:not(.research-case):has(.case-hero) :is(.studio-heading,.studio-columns,.studio-steps,.process-research,.case-perspective,.studio-example,.story-chapter,.avora-detail,.avora-flow) p:not(.eyebrow),
+body:not(.research-case):has(.case-hero) .project-process > p:not(.eyebrow) {
+  font-size: clamp(1rem, .96rem + .24vw, 1.09rem);
+  line-height: 1.7; max-width: 66ch;
+}
+body:not(.research-case):has(.case-hero) :is(.studio-columns,.studio-steps,.case-perspective,.story-chapter) p + p { margin-top: .8em; }
+body:not(.research-case):has(.case-hero) :is(.studio-frame,.project-case-art,.process-block,.story-gallery figure) figcaption {
+  font-family: var(--sans); font-size: .94rem;
+  font-weight: 500; line-height: 1.55; letter-spacing: 0;
+  margin-top: .65rem;
+}
+body:not(.research-case):has(.case-hero) .studio-frame figcaption strong {
+  display: block; font-size: 1rem; line-height: 1.4; font-weight: 650;
+}
+body:not(.research-case):has(.case-hero) .studio-frame figcaption span {
+  font-size: .94rem; line-height: 1.55; margin-top: .22rem;
+}
+body:not(.research-case):has(.case-hero) .studio-placeholder {
+  padding: .8rem; text-align: center; font-size: .94rem; line-height: 1.45;
+}
+body:not(.research-case):has(.case-hero) .related-card > span {
+  padding: 1rem 1.05rem 1.15rem;
+}
+body:not(.research-case):has(.case-hero) .related-card small {
+  font-size: .94rem; line-height: 1.55; margin-top: .4rem;
+}
+@media (max-width: 760px) {
+  body:not(.research-case):has(.case-hero) .case-hero { padding-block: 1.8rem 2.4rem; gap: 1.45rem; }
+  body:not(.research-case):has(.case-hero) :is(.studio-chapter,.story-chapter,.project-process,.avora-detail,.avora-flow,.case-documents) h2 {
+    font-size: clamp(1.95rem, 8vw, 2.6rem); line-height: 1.15; text-wrap: balance;
+  }
+  body:not(.research-case):has(.case-hero) .studio-contents[data-sticky-nav] { gap: .3rem; padding-inline: .2rem; }
+}
+@media (max-width: 360px) {
+  body:not(.research-case):has(.case-hero) .case-topbar > a { min-height: 40px; }
+  body:not(.research-case):has(.case-hero) .case-topbar { gap: .15rem .6rem; }
+}

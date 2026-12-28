@@ -1,0 +1,16 @@
+/* Image-led showcase cards: genuine native captures with slim modern phone frames.
+   Uses identical markup in inline mobile and rail-driven desktop stages. */
+.product-poster.poster-native-teaser{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr);align-items:stretch;justify-items:stretch;padding:clamp(.65rem,4.2cqi,1.8rem);gap:0;isolation:isolate;overflow:hidden}
+.product-poster.poster-native-teaser::before{inset:5% -11% -32%;height:auto;border-radius:50%;border:1px solid #ffffff3d;background:radial-gradient(ellipse at 50% 40%,#ffffff22 0%,transparent 62%);z-index:0}
+.poster-native-teaser.poster-stream{background:radial-gradient(ellipse at 48% 12%,#6ac0ba50,transparent 58%),linear-gradient(140deg,#183840 4%,#266365 54%,#142e37 100%);border-color:#3e6e72}
+.poster-native-teaser.poster-prompter{background:radial-gradient(ellipse at 48% 14%,#8d7af177,transparent 66%),linear-gradient(145deg,#191b35,#4c3f72 55%,#191b35);border-color:#625784}
+.poster-native-teaser.poster-care{background:radial-gradient(ellipse at 50% 16%,#c6e8f480,transparent 60%),linear-gradient(145deg,#507ba5,#dceaf3 55%,#82adc5);border-color:#739dbb}
+.teaser-screens{display:flex;position:relative;z-index:1;align-items:center;justify-content:center;gap:clamp(.7rem,5cqi,2rem);min-width:0;min-height:0;width:100%;height:100%}
+.teaser-phone-shell{position:relative;flex:0 1 min(32cqi,250px);min-width:0;max-height:100%;width:min(32cqi,250px);padding:clamp(3px,.65cqi,5px);border:1px solid #817a7d;border-radius:clamp(13px,3.8cqi,29px);background:linear-gradient(145deg,#837b80,#383339 15%,#17151a 72%,#51484d);box-shadow:0 14px 28px #10141d70,0 3px 7px #0005,inset 0 0 0 1px #e6ddd328}
+.teaser-phone-shell:nth-child(2){transform:translateY(clamp(2px,1.2cqi,8px))}
+.product-poster.poster-native-teaser .teaser-phone-shell img{display:block;width:100%;height:auto!important;max-width:100%;aspect-ratio:auto!important;object-fit:contain;border-radius:clamp(9px,3cqi,24px);box-shadow:none;background:#151517}
+.poster-teaser-single .teaser-phone-shell{flex-basis:min(34cqi,238px);width:min(34cqi,238px)}
+.poster-teaser-single::before{inset:0 7% 0!important;transform:rotate(-25deg);background:radial-gradient(ellipse at center,#a49bff34,transparent 68%)!important}
+.chapter-stage::after{content:none!important}
+@media(min-width:1050px){.chapter-layer .poster-native-teaser{padding:4%;height:100%}}
+@media(max-width:649px){.product-poster.poster-native-teaser{padding:5%;gap:0}.teaser-phone-shell{flex-basis:min(36cqi,200px);width:min(36cqi,200px)}.poster-teaser-single .teaser-phone-shell{flex-basis:min(38cqi,210px);width:min(38cqi,210px)}}

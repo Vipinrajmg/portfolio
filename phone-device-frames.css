@@ -1,0 +1,42 @@
+/* Presentation bezel for single, genuine phone-interface captures and labelled original design exports.
+   The source image remains untouched and the original-image link stays available.
+   No notch, status bar, or controls are drawn over captured pixels. */
+.portfolio-phone-frame {
+  --frame-bezel: clamp(4px, .5vw, 6px);
+  --frame-radius: clamp(18px,2.4vw,32px);
+  display:block;position:relative;box-sizing:border-box;min-width:0;
+  width:min(100%,244px);padding:var(--frame-bezel);
+  background:linear-gradient(145deg,#777477 0%,#383339 14%,#232025 39%,#151418 77%,#51484d 100%);
+  border:1px solid #6f6b68;border-radius:var(--frame-radius);
+  box-shadow:0 12px 24px #172a2130,0 3px 6px #0005,inset 0 0 0 1px #e4d9d025;
+}
+.portfolio-phone-frame::before,.portfolio-phone-frame::after{
+  content:"";position:absolute;z-index:1;pointer-events:none;width:3px;background:linear-gradient(#817b77,#3c3938);
+  border-radius:2px;
+}
+.portfolio-phone-frame::before{left:-3px;top:21%;height:8%;box-shadow:0 32px 0 #514c4b}
+.portfolio-phone-frame::after{right:-3px;top:27%;height:11%}
+.portfolio-phone-frame>img {
+  display:block!important;width:100%!important;max-width:100%!important;height:auto!important;max-height:none!important;
+  object-fit:contain!important;margin:0!important;transform:none!important;border:0!important;
+  border-radius:calc(var(--frame-radius) - var(--frame-bezel) - 1px)!important;box-shadow:none!important;background:#151517;
+}
+a.portfolio-phone-frame {text-decoration:none}
+a.portfolio-phone-frame:focus-visible {outline:3px solid #4d9db3;outline-offset:4px}
+.evidence-gallery.phone-gallery .evidence-frame>a:has(.portfolio-phone-frame){align-items:center;justify-content:center;overflow:visible}
+.evidence-gallery.phone-gallery .portfolio-phone-frame{width:min(100%,240px)}
+.native-app-stage>.portfolio-phone-frame {width:min(100%,222px);--frame-bezel:clamp(3px,.45vw,5px)}
+.native-app-stage>.portfolio-phone-frame:nth-child(2){transform:translateY(.25rem)}
+.locator-phones>.portfolio-phone-frame {width:clamp(6.7rem,20vw,13.4rem);max-width:46%;--frame-bezel:clamp(3px,.45vw,5px)}
+.locator-phones>.portfolio-phone-frame:first-child{transform:translateY(-.35rem)}
+.locator-phones>.portfolio-phone-frame:last-child{transform:translateY(.35rem)}
+.luma-screen-grid figure>a.portfolio-phone-frame,.luma-demo figure>a.portfolio-phone-frame{width:min(calc(100% - 6px),275px);padding:var(--frame-bezel);border:1px solid #6f6b68;border-radius:var(--frame-radius);overflow:visible;background:linear-gradient(145deg,#777572,#3e3a39 15%,#171719 65%,#514d4b);box-shadow:0 12px 24px #172a2130,0 3px 6px #0005,inset 0 0 0 1px #e4d9d025}
+@media(max-width:540px){
+  .portfolio-phone-frame {--frame-bezel:5px;--frame-radius:24px}
+  .native-app-stage>.portfolio-phone-frame,.locator-phones>.portfolio-phone-frame{--frame-radius:17px;--frame-bezel:3px}
+  .native-app-stage>.portfolio-phone-frame:nth-child(2){transform:none}
+  .native-app-stage>.portfolio-phone-frame::before,.native-app-stage>.portfolio-phone-frame::after,.locator-phones>.portfolio-phone-frame::before,.locator-phones>.portfolio-phone-frame::after{width:2px}
+  .native-app-stage>.portfolio-phone-frame::before,.locator-phones>.portfolio-phone-frame::before{left:-2px;box-shadow:none}
+  .native-app-stage>.portfolio-phone-frame::after,.locator-phones>.portfolio-phone-frame::after{right:-2px}
+  .luma-demo figure>a.portfolio-phone-frame{--frame-bezel:4px;--frame-radius:17px}
+}

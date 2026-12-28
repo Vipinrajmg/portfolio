@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en-IE">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#e8efe3">
+  <meta name="description" content="Native iPhone media-library prototype with a local Mac streaming service, demonstrated in isolated simulator QA.">
+  <title>StreamVault | Vipin Raj MG</title>
+  <link rel="stylesheet" href="../styles.css">
+  <link rel="stylesheet" href="../hotel-booking/case-study.css">
+  <link rel="stylesheet" href="../project-process.css">
+  <script src="../app.js" defer></script>
+  <link rel="stylesheet" href="../shared-case-layout.css">
+  <link rel="stylesheet" href="../case-presentations.css">
+  <script src="../project-carousel.js" defer></script>
+  <link rel="stylesheet" href="evidence.css?v=portfolio-editorial20261228">
+<link rel="stylesheet" href="../ia-diagrams.css">
+  <link rel="stylesheet" href="../phone-device-frames.css?v=20261227">
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="shell topbar case-topbar">
+  <a class="brand" href="../">Vipin Raj MG</a>
+  <a class="case-back" href="../#work">Back to selected work</a>
+</header>
+<main class="shell" id="main"><section class="case-hero" aria-labelledby="case-title"><div><p class="eyebrow">Independent product design · iOS prototype · 2026</p><h1 id="case-title">StreamVault</h1><p class="case-intro">A local-first media workspace for browsing files on a Mac and playing them on an iPhone without uploading them to a cloud library. An isolated iOS simulator test verified browsing and direct playback.</p><a class="pill work-action" href="#screens">Explore the actual interface</a></div><figure class="project-case-art native-app-hero"><div class="native-app-stage"><a class="portfolio-phone-frame" href="../assets/streamvault-evidence/sv-connected.png" target="_blank" rel="noopener" aria-label="View original screen at full size"><img src="../assets/streamvault-evidence/sv-connected.png" alt="Actual StreamVault simulator connected library displaying two fictional folders" width="1206" height="2622"></a><a class="portfolio-phone-frame" href="../assets/streamvault-evidence/sv-coastal-player.png" target="_blank" rel="noopener" aria-label="View original direct playback screenshot"><img src="../assets/streamvault-evidence/sv-coastal-player.png" alt="Actual native StreamVault player rendering a synthetic coastal landscape video, Original Direct play" width="1206" height="2622"></a></div><figcaption>Native iPhone simulator · Synthetic coastal clip</figcaption></figure></section><nav class="studio-contents" data-sticky-nav aria-label="Case study chapters"><a href="#presentation">Project</a><a href="#screens">Actual interface</a><a href="#workflow">Playback flow</a><a href="#wireframes">Structure</a><a href="#ux-review">Limits & next checks</a></nav><div class="case-presentation evidence-case" data-case="streamvault"><section class="section studio-chapter" id="presentation" aria-labelledby="presentation-title"><div class="studio-heading"><h2 id="presentation-title">Find the media you already have</h2><p>People who already keep videos on a Mac should be able to watch them on an iPhone without copying each file first or setting up a cloud library. I explored an interface that makes the local connection, available folders and playback state clear.</p></div><dl class="evidence-facts" aria-label="Project snapshot"><div><dt>My role</dt><dd>Independent product and UX designer</dd></div><div><dt>Design focus</dt><dd>Library navigation and playback</dd></div><div><dt>Implementation</dt><dd>SwiftUI, AVKit, Python service</dd></div><div><dt>Status</dt><dd>Native simulator build verified</dd></div></dl><div class="studio-columns"><article><h3>Who it’s for</h3><p>People with locally stored films, personal videos or creative projects who want to watch selected media over a trusted network.</p></article><article><h3>Make connection state visible</h3><p>I separated setup from everyday browsing. The library displays whether the Mac is connected; folders and current-folder search help users find a title, without suggesting every file on the Mac is shared.</p></article></div><aside class="case-perspective"><h3>From design to native prototype</h3><p>I defined the interaction requirements and used coding assistance to implement the SwiftUI client and local Python service. An isolated Xcode build connected to a loopback-only sample library and played a silent, 12-second synthetic coastal clip in AVKit. That verified the basic direct-play path in the simulator only.</p></aside></section><section class="section studio-chapter" id="screens" aria-labelledby="screens-title"><div class="studio-heading"><p class="eyebrow">Native application evidence</p><h2 id="screens-title">Explore the actual interface</h2><p>These are actual screen captures from an isolated Xcode build, presented in device frames. The localhost-only test service used a fictional library and a silent synthetic QA video; it never shared my personal files. Launch-only test navigation entered the existing native folder and player views.</p></div><div class="evidence-gallery phone-gallery native-interface-gallery"><figure class="evidence-frame"><a href="../assets/streamvault-evidence/sv-home.png" target="_blank" rel="noopener"><span class="portfolio-phone-frame"><img src="../assets/streamvault-evidence/sv-home.png" alt="Actual disconnected library screen showing Connect your Mac and native bottom tabs" loading="lazy" decoding="async" width="1206" height="2622"></span></a><figcaption><strong>01 · Clear starting state</strong><span>Connect the Mac before the library becomes available.</span></figcaption></figure><figure class="evidence-frame"><a href="../assets/streamvault-evidence/sv-connected.png" target="_blank" rel="noopener"><span class="portfolio-phone-frame"><img src="../assets/streamvault-evidence/sv-connected.png" alt="Actual connected simulator library with fictional Sample films and Practice reels folders" loading="lazy" decoding="async" width="1206" height="2622"></span></a><figcaption><strong>02 · Shared library</strong><span>Two synthetic folders returned from the isolated Mac service.</span></figcaption></figure><figure class="evidence-frame"><a href="../assets/streamvault-evidence/sv-coastal-folder.png" target="_blank" rel="noopener"><span class="portfolio-phone-frame"><img src="../assets/streamvault-evidence/sv-coastal-folder.png" alt="Native folder screen showing Coastal study.mp4 and file size" loading="lazy" decoding="async" width="1206" height="2622"></span></a><figcaption><strong>03 · Browse and find</strong><span>Current-folder search and visible file type/size.</span></figcaption></figure><figure class="evidence-frame"><a href="../assets/streamvault-evidence/sv-coastal-player.png" target="_blank" rel="noopener"><span class="portfolio-phone-frame"><img src="../assets/streamvault-evidence/sv-coastal-player.png" alt="Actual StreamVault direct player showing a synthetic scenic clip titled Coastal study.mp4" loading="lazy" decoding="async" width="1206" height="2622"></span></a><figcaption><strong>04 · Direct playback</strong><span>Actual native player rendering the silent synthetic coastal study; no private media.</span></figcaption></figure></div></section><section class="section studio-chapter" id="workflow" aria-labelledby="workflow-title"><div class="studio-heading"><h2 id="workflow-title">The local playback path</h2><p>Keep setup understandable, then let users browse and play their media. Original playback, smart remux and compatibility conversion offer distinct ways to handle unsupported files.</p></div><div class="process-block"><h3>Local playback journey</h3><ol class="project-flow"><li>Pair on private Wi-Fi</li><li>Open shared folder</li><li>Choose a video</li><li>Start playback</li></ol></div><ol class="studio-steps"><li><h3>Pair devices</h3><p>Connect to the Mac using the locally provided pairing details.</p></li><li><h3>Browse available folders</h3><p>Explore the shared library and identify a title.</p></li><li><h3>Choose playback</h3><p>Use direct playback where compatible, or select smart playback or compatibility conversion.</p></li><li><h3>Review connection errors</h3><p>If playback is interrupted, error and compatibility controls offer a recovery path. Real Wi-Fi reconnection remains to be tested.</p></li></ol></section><section class="section studio-chapter" id="wireframes" aria-labelledby="wireframes-title"><div class="studio-heading"><h2 id="wireframes-title">Information architecture</h2><p>Library and Recent lead to the same player; Settings keeps connection and pairing controls separate from browsing.</p></div><figure class="ia-flow" aria-labelledby="stream-ia-caption"><figcaption id="stream-ia-caption">Connected information architecture · current Swift source</figcaption><ul class="ia-tree"><li><div class="ia-node ia-root"><span class="ia-kind">App</span><strong>StreamVault</strong></div><ul class="ia-spread" style="--ia-columns:3"><li><div class="ia-node ia-primary"><span class="ia-kind">Workspace</span><strong>Library</strong></div><ul><li><div class="ia-node ia-primary"><span class="ia-kind">Workspace</span><strong>Mac connection</strong></div><ul><li><div class="ia-node ia-leaf"><strong>Disconnected / Connect</strong></div></li><li><div class="ia-node ia-primary"><span class="ia-kind">Workspace</span><strong>Connected Mac</strong></div><ul><li><div class="ia-node ia-primary"><span class="ia-kind">Workspace</span><strong>Shared folders</strong></div><ul><li><div class="ia-node ia-primary"><span class="ia-kind">Workspace</span><strong>Nested folder</strong></div><ul><li><div class="ia-node ia-leaf"><strong>Search this folder</strong></div></li><li><div class="ia-node ia-leaf"><strong>Pull to refresh</strong></div></li><li><div class="ia-node ia-primary"><span class="ia-kind">Workspace</span><strong>Selected video</strong></div><ul><li><div class="ia-node ia-primary"><span class="ia-kind">Workspace</span><strong>Full-screen Player</strong></div><ul><li><div class="ia-node ia-leaf"><strong>Auto / direct playback</strong></div></li><li><div class="ia-node ia-leaf"><strong>Smart remux · original picture, AAC</strong></div></li><li><div class="ia-node ia-leaf"><strong>Compatibility · H.264 / AAC</strong></div></li><li><div class="ia-node ia-leaf"><strong>Close / Picture in Picture</strong></div></li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></li></ul></li><li><div class="ia-node ia-primary"><span class="ia-kind">Workspace</span><strong>Recent</strong></div><ul><li><div class="ia-node ia-primary"><span class="ia-kind">Workspace</span><strong>Recent titles</strong></div><ul><li><div class="ia-node ia-leaf"><strong>Open same full-screen Player</strong></div></li></ul></li></ul></li><li><div class="ia-node ia-primary"><span class="ia-kind">Workspace</span><strong>Settings</strong></div><ul><li><div class="ia-node ia-leaf"><strong>Mac server setup</strong></div></li><li><div class="ia-node ia-leaf"><strong>Enter IP and token</strong></div></li><li><div class="ia-node ia-leaf"><strong>Connect</strong></div></li><li><div class="ia-node ia-leaf"><strong>Connection status</strong></div></li></ul></li></ul></li></ul><p class="ia-caption">Library and Recent share the same player; they are two entry points, not two players. Playback modes represent implementation paths on a local network, not verified compatibility.</p></figure></section><section class="section studio-chapter" id="ux-review" aria-labelledby="ux-review-title"><div class="studio-heading"><h2 id="ux-review-title">Limits and next checks</h2><p>The iOS build, synthetic folder listing and direct playback were verified in an isolated simulator. This is not a released streaming service.</p></div><div class="studio-columns"><article><h3>Privacy and boundaries</h3><p>The documented service requires a token, but uses unencrypted local HTTP. Use a trusted private network only. No cloud or remote streaming is claimed.</p></article><article><h3>Proposed QA</h3><p>Next, test physical iPhone playback on private Wi-Fi, seeking, reconnection, smart remux and format conversion. Observe whether a new user can pair, locate a video and recover after an interruption.</p></article></div></section></div></main>
+<section class="shell section related-work" aria-labelledby="related-work-title">
+  <div class="related-heading">
+    <div><p class="eyebrow">Keep exploring</p><h2 id="related-work-title">More selected work</h2></div>
+    <div class="related-actions"><a class="inline-link" href="../#work">View all work</a><button type="button" class="related-arrow" data-related-prev aria-label="Show previous projects" disabled><span aria-hidden="true">←</span></button><button type="button" class="related-arrow" data-related-next aria-label="Show next projects"><span aria-hidden="true">→</span></button></div>
+  </div>
+  <div class="related-viewport" data-related-viewport tabindex="0" aria-label="Project cards; swipe or scroll horizontally">
+    <div class="related-track">
+      <a class="related-card" href="../ux-research-studio/">
+        <img src="../assets/private-project.svg" alt="" loading="lazy" decoding="async">
+        <span><strong>UX Research Studio</strong><small>Private case study · available on request</small></span>
+      </a>
+      <a class="related-card" href="../hotel-booking/">
+        <img src="../assets/voyastay-hero-reference.webp" alt="" loading="lazy" decoding="async">
+        <span><strong>Voyastay</strong><small>Hotel booking · UX case study</small></span>
+      </a>
+      <a class="related-card" href="../avora/">
+        <img src="../assets/avora-preview.webp" alt="" loading="lazy" decoding="async">
+        <span><strong>Avora Bank</strong><small>Responsive banking · UI design</small></span>
+      </a>
+      <a class="related-card" href="../onetouch/">
+        <img src="../assets/onetouch.webp" alt="" loading="lazy" decoding="async">
+        <span><strong>OneTouch</strong><small>Admin portal · Web and iPad</small></span>
+      </a>
+      <a class="related-card" href="../nature-nest/">
+        <img src="../assets/nature-nest.webp" alt="" loading="lazy" decoding="async">
+        <span><strong>Nature Nest</strong><small>Business performance · Dashboard UI concept</small></span>
+      </a>
+      <a class="related-card" href="../story-locator/">
+        <img src="../assets/story-locator.webp" alt="" loading="lazy" decoding="async">
+        <span><strong>Story Locator</strong><small>Film location-scouting · Design concept</small></span>
+      </a>
+      <a class="related-card" href="../storystudio/">
+        <img src="../assets/private-project.svg" alt="" loading="lazy" decoding="async">
+        <span><strong>CineDove</strong><small>Private case study · available on request</small></span>
+      </a>
+      <a class="related-card" href="../forma/">
+        <img src="../assets/forma.webp" alt="" loading="lazy" decoding="async">
+        <span><strong>FORMA 3D</strong><small>Local AI 3D workspace · macOS prototype</small></span>
+      </a>
+      <a class="related-card" href="../studioprompter/">
+        <img src="../assets/private-project.svg" alt="" loading="lazy" decoding="async">
+        <span><strong>StudioPrompter</strong><small>Private case study · available on request</small></span>
+      </a>
+      <a class="related-card" href="../careflow/">
+        <img src="../assets/private-project.svg" alt="" loading="lazy" decoding="async">
+        <span><strong>CareFlow</strong><small>Private case study · available on request</small></span>
+      </a>
+    </div>
+  </div>
+</section>
+<footer class="site-footer" id="contact">
+  <div class="shell site-footer-inner">
+    <div class="footer-main">
+      <div class="footer-signoff">
+        <p class="eyebrow">Have a project in mind?</p>
+        <h2>Let’s make it<br><em>thoughtful.</em></h2>
+        <a class="footer-email" href="mailto:mgvipinraj@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg><span>Get in touch</span></a>
+      </div>
+      <div class="footer-details">
+        <p class="footer-name">Vipin Raj MG</p><p class="footer-role">Product designer · Dublin, Ireland</p>
+        <nav class="footer-nav" aria-label="Footer navigation"><a href="../#work">Selected work</a><a href="../#resume">Experience</a><a href="../#about">About</a><a href="#top">Back to top</a></nav>
+        <nav class="footer-socials" aria-label="Social profiles">
+          <a href="https://www.linkedin.com/in/vipinrajmg/" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9v10M5 5v.1M10 19v-6a4 4 0 0 1 8 0v6M10 10v9"/></svg><span>LinkedIn</span></a>
+          <a href="https://www.behance.net/mgvipinraj" aria-label="Behance"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h8a3 3 0 0 1 0 6H3zm0 6h9a3.5 3.5 0 0 1 0 7H3zm13-5h5m-6 7h7a3.5 3.5 0 0 0-7 0Zm0 0a3.5 3.5 0 0 0 6 2"/></svg><span>Behance</span></a>
+          <a href="https://www.instagram.com/mgvipinraj/" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg><span>Instagram</span></a>
+        </nav>
+      </div>
+    </div>
+    <div class="footer-bottom"><span>© <span class="current-year">2026</span> Vipin Raj MG</span><span>Designed with care in Dublin</span></div>
+  </div>
+</footer>
+
+</body>
+</html>
