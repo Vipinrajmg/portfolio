@@ -154,3 +154,6 @@
 .native-reflection{margin-top:2rem}
 @media(max-width:850px){.native-facts,.native-gallery{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:540px){.native-case-art{padding:.8rem;gap:.5rem}.native-case-art img{border-width:3px;border-radius:.8rem}.native-case-art .native-hero-wire{transform:translateY(.5rem) rotate(-3deg)}.native-case-art .native-hero-phone{transform:rotate(2deg)}.native-facts{gap:.65rem}.native-facts article{padding:.8rem}.native-gallery{grid-template-columns:minmax(0,1fr)}.native-gallery figure{width:min(100%,21rem);margin-inline:auto}.native-gallery figcaption{font-size:.96rem}}
+
+/* Group native evidence into navigable chapters rather than a single long grid. */
+.native-gallery-chapter{margin:2.2rem 0 2.7rem}.native-gallery-chapter>h3{margin:0 0 .35rem;font-size:clamp(1.25rem,2vw,1.55rem)}.native-gallery-chapter>p{margin:0 0 1.15rem;color:var(--muted);max-width:70ch;line-height:1.55}.native-extra{border:1px solid #c5d0bf;border-radius:1rem;padding:1rem; margin:.9rem 0;background:#f8faf6}.native-extra summary{cursor:pointer;font-weight:650;min-height:44px;display:list-item;padding:.65rem .25rem;color:var(--ink)}.native-extra>p{margin:.5rem 0 1.2rem;color:var(--muted)}.native-extra .native-gallery{margin-top:1rem}.native-gallery figcaption small{font-size:.77rem}
