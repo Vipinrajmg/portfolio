@@ -135,3 +135,22 @@
 /* The Figma embed may contain its own device chrome. The modern metal edge
    is deliberately only a slim outer line; no duplicate bezel or fake cutout. */
 .voyastay-device-shell{border-color:#5a535b;background:linear-gradient(145deg,#7a7379,#302a32 45%,#151418);box-shadow:0 12px 28px #233c3033,0 2px 6px #18332625}
+
+/* Current native prototype evidence is separate from original coursework. */
+.native-case-art{display:flex;align-items:center;justify-content:center;gap:clamp(.65rem,2vw,1.4rem);padding:clamp(1rem,3vw,2.4rem);margin:0;min-width:0;background:radial-gradient(ellipse at 68% 50%,#e0e9ce,#edf1e9 56%,transparent 80%);border-radius:1.6rem}
+.native-case-art>div{min-width:0;display:grid;align-content:start;gap:.55rem;width:46%;text-align:center}
+.native-case-art .native-hero-wire{transform:translateY(1.3rem) rotate(-5deg);width:38%;opacity:.94}
+.native-case-art .native-hero-phone{transform:rotate(4deg);width:48%}
+.native-case-art img{width:100%;height:auto;max-height:30rem;object-fit:contain;display:block;background:white;border-radius:1.25rem;border:5px solid #222b28;box-shadow:0 12px 25px #293e3450}
+.native-case-art span{font-size:.77rem;font-weight:650;color:#42634e}
+.native-facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem;margin:1.4rem 0 2rem}
+.native-facts article{min-width:0;padding:1rem 1.2rem;background:#edf2e8;border:1px solid #becbb8;border-radius:1rem}
+.native-facts strong,.native-facts span{display:block}.native-facts strong{font:750 clamp(1.35rem,2.4vw,2.2rem)/1.2 var(--sans);color:var(--ink)}.native-facts span{font-size:.92rem;color:var(--muted);margin-top:.4rem}
+.native-gallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.4rem;align-items:start}
+.native-gallery figure{display:grid;gap:.8rem;margin:0;padding:.85rem;min-width:0;border:1px solid #c5d0bf;border-radius:1.2rem;background:#fff;box-shadow:0 8px 20px #253c3012}
+.native-shot{display:block;padding:5px;background:#21302a;border-radius:1.25rem;overflow:hidden}
+.native-shot img{display:block;width:100%;height:auto;border-radius:.95rem;aspect-ratio:828/1792;object-fit:contain;background:#f8faf8}
+.native-gallery figcaption{display:grid;gap:.35rem;color:var(--muted);font-size:.9rem;line-height:1.55}.native-gallery figcaption small{font-weight:600;color:#527054}.native-gallery figcaption strong{font-size:1.05rem;color:var(--ink)}.native-gallery figcaption a{margin-top:.3rem;display:inline-flex;min-height:44px;align-items:center}
+.native-reflection{margin-top:2rem}
+@media(max-width:850px){.native-facts,.native-gallery{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:540px){.native-case-art{padding:.8rem;gap:.5rem}.native-case-art img{border-width:3px;border-radius:.8rem}.native-case-art .native-hero-wire{transform:translateY(.5rem) rotate(-3deg)}.native-case-art .native-hero-phone{transform:rotate(2deg)}.native-facts{gap:.65rem}.native-facts article{padding:.8rem}.native-gallery{grid-template-columns:minmax(0,1fr)}.native-gallery figure{width:min(100%,21rem);margin-inline:auto}.native-gallery figcaption{font-size:.96rem}}
